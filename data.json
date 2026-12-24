@@ -1,377 +1,384 @@
 {
-  "date": "23 December 2026",
+  "date": "24 December 2026",
   "summary": {
-    "key_signal": "Cheniere Energy emite FID y NTP a Bechtel para Sabine Pass LNG Expansion en diciembre 2026, abriendo una ventana inmediata de procurement de válvulas con bolas inox forjadas API 6D para servicio criogénico y ESD.",
+    "key_signal": "Worley adjudicado EPC para CP2 LNG (nov 2026) + FortisBC Tilbury en marcha + nueva refinería Baytown Exxon anunciada: múltiples ventanas de procurement de bolas inox forjadas abiertas simultáneamente en USA/Canadá",
     "market_temp": 82
   },
   "opportunities": [
     {
-      "title": "Cheniere Sabine Pass LNG Expansion — Bechtel EPC: bolas inox forjadas para válvulas criogénicas y ESD",
-      "company": "Bechtel Energy Inc. / Cheniere Energy",
-      "location": "Sabine Pass, Louisiana, USA",
-      "type": "Suministro de componentes forjados a EPC",
-      "description": "Cheniere emitió FID y full NTP a Bechtel el 1 de diciembre de 2026 para la primera fase de la SPL Expansion. El proyecto requiere miles de válvulas de bola API 6D para líneas criogénicas LNG, ESD y servicio de alta presión. AMPO Poyam ya supera las 20.000 válvulas instaladas en Cheniere, lo que confirma que el estándar de bola inox forjada está establecido y abre oportunidad de entrada como sub-proveedor de bolas a fabricantes de válvulas homologados por Bechtel/Cheniere.",
-      "probability": "Alta",
-      "tags": [
-        "LNG",
-        "API6D",
-        "criogénico",
-        "ESD",
-        "Bechtel",
-        "Cheniere",
-        "FID2026"
-      ],
-      "source_url": "https://www.nextmsc.com/news/cheniere-sabine-pass-fid-supports-oil-gas-epc-market",
-      "source_title": "Oil & Gas EPC Industry Update: Cheniere Sabine Pass FID",
-      "date": "2 December 2026"
-    },
-    {
-      "title": "AMPO POYAM VALVES — Sub-proveedor de bolas inox forjadas: Sabine Pass Berth Expansion adicional",
-      "company": "AMPO POYAM VALVES",
-      "location": "Sabine Pass, Louisiana, USA / Aretxabaleta, Spain",
-      "type": "Partnership con fabricante de válvulas homologado",
-      "description": "AMPO Poyam acaba de recibir contrato adicional para suministrar válvulas en la expansión del muelle de Sabine Pass, sumando más de 20.000 válvulas en Cheniere. AMPO es fabricante de válvulas, no de bolas forjadas: existe oportunidad real de posicionarse como proveedor de bolas inox ~4\" ~10kg para alimentar su cadena de producción, especialmente dado que Michigan elimina lead times transatlánticos.",
-      "probability": "Alta",
-      "tags": [
-        "AMPO",
-        "LNG",
-        "partnership",
-        "bolas-inox",
-        "Cheniere",
-        "Sabine-Pass"
-      ],
-      "source_url": "https://www.ampo.com/new/ampo-poyam-valves-awarded-new-contract-supply-additional-valves-sabine-pass-lng-berth-expansion",
-      "source_title": "AMPO POYAM VALVES awarded new contract for Sabine Pass LNG Berth Expansion",
-      "date": "November 2026"
-    },
-    {
-      "title": "Sempra Port Arthur LNG North Expansion — Pre-calificación temprana de proveedores de componentes forjados",
-      "company": "Sempra Infrastructure",
-      "location": "Port Arthur, Texas, USA",
-      "type": "Suministro anticipado — fase FEED/pre-FID",
-      "description": "Sempra ha iniciado pre-filing ante FERC en agosto 2026 con aplicación formal esperada en julio 2027. El proyecto requerirá proveedores con experiencia LNG y calificaciones para servicio criogénico, alta presión, ESD y aplicaciones críticas. No hay AVL pública aún, lo que representa la ventana ideal para iniciar contacto y proceso de homologación antes de que se consoliden las listas de proveedores aprobados.",
+      "title": "CP2 LNG Expansion — Worley EPC adjudicado nov 2026: componentes forjados inox para válvulas API 6D criogénicas",
+      "company": "Worley / CP2 LNG",
+      "location": "Cameron Parish, Louisiana, USA",
+      "type": "Componente forjado — bola inox para válvula criogénica API 6D",
+      "description": "Worley fue adjudicado el contrato EPC para la expansión CP2 LNG en noviembre 2026. El proyecto requiere válvulas API 6D criogénicas para líneas de licuefacción, siendo las bolas inox forjadas ~4\" componente crítico del bill of materials. Con planta AFG en Michigan, el ciclo de aprobación con Worley como EPC puede iniciarse inmediatamente. La ventana de pre-calificación de sub-proveedores de componentes forjados se abre típicamente 6-9 meses tras adjudicación EPC.",
       "probability": "Media",
       "tags": [
         "LNG",
-        "Sempra",
+        "API 6D",
+        "criogénico",
+        "Worley",
+        "EPC",
+        "forjado inox",
+        "USA"
+      ],
+      "source_url": "https://valve-world-americas.com/tag/lng/feed",
+      "source_title": "LNG Archives - Valve World Americas",
+      "date": "04 November 2026"
+    },
+    {
+      "title": "FortisBC Tilbury LNG Facility Expansion — válvulas criogénicas y ESD forjadas inox para mercado canadiense",
+      "company": "FortisBC",
+      "location": "Delta, British Columbia, Canada",
+      "type": "Componente forjado — bola inox para válvula LNG y ESD",
+      "description": "FortisBC avanza con la expansión de la instalación LNG Tilbury (julio 2026). El proyecto implica expansión de capacidad de licuefacción con requerimientos de válvulas criogénicas y ESD certificadas. AFG Michigan tiene acceso directo al mercado canadiense sin barreras arancelarias bajo CUSMA/USMCA. FortisBC trabaja con EPCs locales canadienses; la estrategia es contactar al fabricante de válvulas proveedor del proyecto para cualificar bolas forjadas AFG.",
+      "probability": "Media",
+      "tags": [
+        "LNG",
+        "Canadá",
+        "FortisBC",
+        "criogénico",
+        "ESD",
+        "USMCA",
+        "forjado inox"
+      ],
+      "source_url": "https://valve-world-americas.com/tag/lng/feed",
+      "source_title": "LNG Archives - Valve World Americas",
+      "date": "24 July 2026"
+    },
+    {
+      "title": "Exxon Mobil Baytown Ethylene Plant — nueva capacidad petroquímica USA: válvulas inox para proceso etileno",
+      "company": "Exxon Mobil Corp.",
+      "location": "Baytown, Texas, USA",
+      "type": "Componente forjado — bola inox para válvula de proceso petroquímico",
+      "description": "Exxon Mobil ha anunciado una planta de etileno en Baytown con start esperado 2031 y feedstock gas natural. Los proyectos petroquímicos de esta escala requieren miles de válvulas de bola en acero inox para servicio en fluidos de proceso corrosivos. Con anuncio en noviembre 2026 y start 2031, el ciclo FEED/procurement comenzará 2027-2028. AFG debe iniciar contacto con EPCs potenciales (Fluor, Bechtel, Technip) para pre-calificación ahora.",
+      "probability": "Media",
+      "tags": [
+        "petroquímica",
+        "etileno",
+        "ExxonMobil",
+        "Baytown",
         "FEED",
-        "pre-FID",
-        "ESD",
-        "criogénico",
-        "Port-Arthur"
-      ],
-      "source_url": "https://globalflowcontrol.com/newsroom/sempra-advances-port-arthur-lng-north-expansion",
-      "source_title": "Sempra Advances Port Arthur LNG North Expansion - Global Flow Control",
-      "date": "2026"
-    },
-    {
-      "title": "America's First New Refinery en 50 años — Brownsville/Port Arthur: válvulas inox para unidades de proceso H2",
-      "company": "America First Refining / Reliance Industries",
-      "location": "Port of Brownsville, Texas, USA",
-      "type": "Suministro a proyecto greenfield refinery",
-      "description": "El proyecto de nueva refinería respaldado por Reliance Industries (India) arrancó groundbreaking en Q2 2026 y está en FEED con Matrix Services como contratista. Planta diseñada con proceso de hidrógeno intensivo, lo que implica alta demanda de válvulas de bola inox para servicio H2, alta temperatura y alta presión. Capacidad de 60M barriles. Ventana de procurement de componentes en 2027-2028.",
-      "probability": "Media",
-      "tags": [
-        "refinery",
-        "greenfield",
-        "hidrogeno",
-        "inox",
-        "Texas",
-        "Reliance",
-        "FEED"
+        "API 6D",
+        "forjado inox",
+        "USA"
       ],
       "source_url": "https://worldtradepro.com/projects/united-states/refining-petrochemicals",
       "source_title": "Refinery & Petrochemical Projects in the United States (2026): Tenders & Awards",
       "date": "November 2026"
     },
     {
-      "title": "Rio Grande LNG — Reposición y expansión de valve packages: 15.000 válvulas ya suministradas por AMPO",
-      "company": "AMPO POYAM VALVES / NextDecade / Rio Grande LNG",
-      "location": "Brownsville, Texas, USA",
-      "type": "MRO y suministro incremental a proyecto LNG en ejecución",
-      "description": "AMPO Poyam suministró 15.000 válvulas para Rio Grande LNG (julio 2026). El proyecto en construcción activa generará demanda continua de MRO, spare parts y bolas de reemplazo. La proximidad desde Michigan y la homologación previa de bolas inox forjadas en LNG permiten posicionarse como proveedor de bolas para el inventario de AMPO o directamente para el operador.",
-      "probability": "Media",
-      "tags": [
-        "LNG",
-        "MRO",
-        "Rio-Grande",
-        "AMPO",
-        "Texas",
-        "bolas-repuesto"
-      ],
-      "source_url": "https://valve-world-americas.com/tag/lng/feed",
-      "source_title": "LNG Archives - Valve World Americas",
-      "date": "13 July 2026"
-    },
-    {
-      "title": "Cadereyta Refinery Reconfiguration México — válvulas inox para unidades de proceso refinería",
-      "company": "Pemex / EPC por definir",
-      "location": "Cadereyta, Nuevo León, México",
-      "type": "Suministro a proyecto de reconfiguración refinería",
-      "description": "Proyecto de reconfiguración activo en refinería de Cadereyta. Proyectos de reconfiguración de refinerías implican sustitución masiva de válvulas en unidades de proceso. La cercanía geográfica desde Michigan a México (fronteras terrestres) y la ausencia de barreras arancelarias USMCA posicionan a AFG favorablemente frente a competidores europeos o asiáticos.",
+      "title": "Lake Charles Methanol II — planta metanol feedstock gas natural: válvulas inox para servicio metanol/H2",
+      "company": "Lake Charles Methanol II LLC",
+      "location": "Lake Charles, Louisiana, USA",
+      "type": "Componente forjado — bola inox para válvula de proceso metanol",
+      "description": "Proyecto de planta de metanol anunciado con start 2029 en Lake Charles, Louisiana. Las plantas de metanol requieren válvulas de bola inox para servicio en ambientes con H2 y gas de síntesis, donde la resistencia a corrosión del 316L es crítica. NACE MR0175 es requerimiento habitual. La ubicación en el corredor industrial de Louisiana Gulf Coast facilita las relaciones con EPCs locales que AFG ya puede estar contactando por LNG. Ventana de procurement estimada 2027-2028.",
       "probability": "Baja",
       "tags": [
-        "refinería",
-        "México",
-        "USMCA",
-        "reconfiguración",
-        "inox",
-        "Pemex"
+        "metanol",
+        "H2",
+        "NACE",
+        "Lake Charles",
+        "Louisiana",
+        "forjado inox",
+        "USA"
       ],
-      "source_url": "https://www.oilandgasadvancement.com/projects/cadereyta-refinery-reconfiguration-nuevo-leon-mexico",
-      "source_title": "Cadereyta Refinery Reconfiguration, Nuevo León, Mexico - Oil&Gas Advancement",
+      "source_url": "https://worldtradepro.com/projects/united-states/refining-petrochemicals",
+      "source_title": "Refinery & Petrochemical Projects in the United States (2026): Tenders & Awards",
+      "date": "November 2026"
+    },
+    {
+      "title": "PJ Valves — modelo de entrada como sub-proveedor de bolas forjadas para EPCs en proyectos LNG USA",
+      "company": "PJ Valves (PJV)",
+      "location": "Hoboken / New Jersey, USA",
+      "type": "Partnership — sub-proveedor de componentes forjados a fabricante de válvulas",
+      "description": "PJ Valves acaba de ganar un contrato de $650,000 con un EPC mayor para suministrar válvulas (ball, butterfly, gate, globe, check) para un proyecto LNG de modernización en New Jersey. PJV es un fabricante especialista de válvulas con HQ en UK y presencia en USA que actúa como tier-1 ante EPCs. AFG Michigan puede posicionarse como sub-proveedor de bolas forjadas inox 4\"/10kg a PJV, replicando el modelo de AMPO. PJV ya tiene el canal EPC establecido.",
+      "probability": "Alta",
+      "tags": [
+        "LNG",
+        "sub-proveedor",
+        "PJ Valves",
+        "New Jersey",
+        "EPC tier-1",
+        "partnership",
+        "forjado inox"
+      ],
+      "source_url": "https://www.gasworld.com/story/pj-valves-wins-650000-contract-for-lng-project/2085939.article",
+      "source_title": "PJ Valves wins $650,000 contract for LNG project | gasworld",
+      "date": "2026"
+    },
+    {
+      "title": "Sabine Pass LNG Berth Expansion — MRO y reposición continua de componentes para >20.000 válvulas instaladas Cheniere",
+      "company": "Cheniere Energy / AMPO POYAM VALVES",
+      "location": "Sabine Pass, Texas, USA",
+      "type": "MRO — suministro de bolas forjadas inox de reposición para válvulas en operación",
+      "description": "Con más de 20.000 válvulas AMPO instaladas en instalaciones Cheniere (Sabine Pass + Berth Expansion nueva), el volumen de MRO de bolas inox forjadas de reposición es significativo y recurrente. AMPO suministra las válvulas pero puede externalizar la fabricación de bolas forjadas a proveedores certificados. AFG Michigan, con la misma especificación ~4\"/10kg 316L, puede calificar como sub-proveedor de bolas para el programa de MRO de AMPO en USA. El nuevo contrato del Berth Expansion amplía la flota instalada.",
+      "probability": "Media",
+      "tags": [
+        "MRO",
+        "Cheniere",
+        "AMPO",
+        "reposición",
+        "LNG",
+        "316L",
+        "forjado",
+        "sub-proveedor"
+      ],
+      "source_url": "https://www.ampo.com/new/ampo-poyam-valves-awarded-new-contract-supply-additional-valves-sabine-pass-lng-berth-expansion",
+      "source_title": "AMPO POYAM VALVES — Sabine Pass LNG Berth Expansion",
       "date": "2026"
     }
   ],
   "alerts": [
     {
-      "level": "Critica",
-      "title": "Cheniere Sabine Pass FID emitido — ventana de procurement Bechtel abierta AHORA",
-      "body": "El 1 de diciembre de 2026 Cheniere emitió FID y NTP completo a Bechtel para SPL Expansion Phase 1. La ventana de pre-calificación de sub-proveedores de componentes forjados (bolas, bridas, cuerpos) para fabricantes de válvulas homologados por Bechtel se abre en las próximas 8-12 semanas. AFG debe contactar de inmediato a fabricantes de válvulas en AVL de Bechtel/Cheniere (AMPO, Flowserve, Cameron/SLB) para iniciar proceso de aprobación técnica de bolas inox forjadas.",
-      "source_url": "https://www.nextmsc.com/news/cheniere-sabine-pass-fid-supports-oil-gas-epc-market",
-      "source_title": "Oil & Gas EPC Industry Update: Cheniere Sabine Pass FID"
+      "level": "Alta",
+      "title": "Worley adjudicado EPC CP2 LNG en nov 2026 — ventana de pre-calificación de sub-proveedores forjados abierta",
+      "body": "El contrato EPC de CP2 LNG adjudicado a Worley en noviembre 2026 activa el ciclo de procurement de componentes. Basado en patrones de proyectos LNG comparables (Rio Grande, Sabine Pass), la ventana de pre-calificación de fabricantes de bolas forjadas inox ante EPCs o fabricantes de válvulas tier-1 se abre 6-9 meses tras la adjudicación EPC, es decir, mayo-agosto 2027. AFG debe iniciar contacto con Worley procurement y con sus sub-proveedores de válvulas API 6D identificados ahora.",
+      "source_url": "https://valve-world-americas.com/tag/lng/feed",
+      "source_title": "LNG Archives - Valve World Americas"
     },
     {
       "level": "Alta",
-      "title": "Escasez crítica de 316L stainless steel en USA — lead times de mills extendiéndose a 2027",
-      "body": "Compradores de acero inoxidable en USA reportan 'frenzy' en procurement, con slots de mills domésticos ya comprometidos hasta principios de 2027. AFG con planta en Michigan puede capitalizar esta escasez como ventaja competitiva frente a competidores que dependen de imports, especialmente si tiene stock de material o contratos marco con proveedores europeos. Comunicar disponibilidad inmediata de bolas inox forjadas a clientes USA es un diferenciador crítico ahora mismo.",
-      "source_url": "https://www.stainless.club/industry-news/read/US-stainless-buyers-scramble-as-2026-mill-availability-dries-up.html",
-      "source_title": "US stainless buyers scramble as 2026 mill availability dries up - Stainless Steel Club"
-    },
-    {
-      "level": "Alta",
-      "title": "Aranceles anti-dumping acero inox chino en USA: 42.5% sobre válvulas + Section 232 25% sobre acero",
-      "body": "Las bolas de acero forjadas procedentes de China soportan una carga arancelaria combinada de hasta 42.5% (Section 301 25% + Forced Labor 12.5% + base 5%) más Section 232 del 25% sobre el acero base. Esto hace que las bolas chinas sean estructuralmente no competitivas en precio real para el mercado USA. AFG Michigan tiene ventaja de coste total de propiedad frente a importadores chinos. Incluir análisis de coste comparativo en materiales comerciales para EPCs y OEMs.",
-      "source_url": "https://htshero.com/hts/8481.30.20.90",
-      "source_title": "HTS 8481.30.20.90: Check (nonreturn) valves, of steel – Duty Rates & Tariffs"
-    },
-    {
-      "level": "Alta",
-      "title": "CBAM Europa: coste de carbono €98.50/t CO₂ — encarece producción de bolas en Europa vs. Michigan",
-      "body": "El precio del certificado CBAM alcanzó €98.50/t CO₂ en agosto 2026, frente a €69.40 en 2025. Esto encarece la exportación de acero inox forjado desde Europa hacia cualquier mercado que aplique costes de carbono. La planta Michigan de AFG opera bajo regulación USA (sin CBAM), lo que elimina este sobrecoste para suministros al mercado norteamericano y mejora la competitividad de precio frente a bolas fabricadas en Europa.",
-      "source_url": "https://energy-solutions.co/supply-chain/risk-index/eu-carbon-border-adjustment-mechanism-cbam-carbon-tariffs-steel-aluminum-cement-fertilizers-electricity-hydrogen",
-      "source_title": "EU Carbon Border Adjustment Mechanism (CBAM) Supply Chain Intelligence 2026"
+      "title": "Industria valve manufacturing en Michigan en declive estructural — oportunidad de posicionamiento como proveedor especializado premium",
+      "body": "IBISWorld reporta que la industria de Valve Manufacturing en Michigan ha reducido establecimientos y los salarios promedio están por debajo de la media nacional a 2026. Esto confirma que el mercado local Michigan tiene menos competencia directa de alto valor añadido, y que AFG Michigan con producto forjado inox premium y certificaciones API tiene una diferenciación estructural frente a fabricantes locales genéricos. La oportunidad es capturar cuota en el segmento high-spec oil & gas donde los players locales no compiten.",
+      "source_url": "https://www.ibisworld.com/united-states/industry/michigan/valve-manufacturing/13384",
+      "source_title": "Valve Manufacturing in Michigan Industry Analysis, 2026 — IBISWorld"
     },
     {
       "level": "Media",
-      "title": "Valve Manufacturing en Michigan en declive estructural — oportunidad de capturar cuota de mercado local",
-      "body": "IBISWorld reporta que la industria de Valve Manufacturing en Michigan ha reducido establecimientos y los ingresos crecen por debajo de la media nacional. Esto indica consolidación del sector local, con potencial salida de competidores regionales. AFG, con su planta Michigan y capacidad de forja de precisión, puede posicionarse para absorber demanda no atendida por fabricantes locales que cierran o reducen capacidad.",
-      "source_url": "https://www.ibisworld.com/united-states/industry/michigan/valve-manufacturing/13384",
-      "source_title": "Valve Manufacturing in Michigan Industry Analysis, 2026 — IBISWorld"
+      "title": "Fallo de válvulas de bola en midstream citado en 14% de incidentes OSHA 2023 — presión regulatoria sobre calidad de componentes forjados",
+      "body": "El U.S. Chemical Safety Board citó fallos de válvulas de bola en 14% de incidentes de liberación de hidrocarburos reportables en 2023, y un fallo en un FPSO del Golfo de México costó $4.8M en pérdida de producción. Esta presión regulatoria (PSM/OSHA 1910.119) impulsa a los operadores a exigir trazabilidad completa y certificación API/NACE en cada componente, incluyendo las bolas forjadas. AFG debe documentar y comunicar su ventaja en trazabilidad y certificación frente a bolas de origen chino o genérico.",
+      "source_url": "https://flowmachinery.com/valves/why-62-of-ball-valve-failures-in-oil-gas-occur-in-midstream",
+      "source_title": "Prevent Ball Valve Failures in Oil & Gas Midstream — FlowMachinery"
+    },
+    {
+      "level": "Media",
+      "title": "Escasez de slots en mills de acero inox USA — mills llenos hasta early 2027 con riesgo de extensión",
+      "body": "Los compradores de acero inox en USA están experimentando una 'frenzy' de compras con slots de mills domésticos ya comprometidos hasta early 2027. Para AFG Michigan, esto significa que asegurar material 316L para producción Q1-Q2 2027 debe hacerse ahora. El riesgo es un cuello de botella en materia prima que retrase entregas justo cuando los proyectos LNG (CP2, FortisBC, Sabine Pass Berth) arranquen procurement activo.",
+      "source_url": "https://www.stainless.club/industry-news/read/US-stainless-buyers-scramble-as-2026-mill-availability-dries-up.html",
+      "source_title": "US stainless buyers scramble as 2026 mill availability dries up — Stainless Steel Club"
     }
   ],
   "projects": [
     {
-      "name": "Cheniere Sabine Pass LNG Expansion — Phase 1 (SPL Expansion)",
+      "name": "CP2 LNG Expansion — Worley EPC",
       "phase": "ejecucion",
-      "companies": "Cheniere Energy (Owner) / Bechtel Energy Inc. (EPC)",
-      "location": "Sabine Pass, Louisiana, USA",
-      "description": "FID y NTP emitidos el 1 de diciembre de 2026. Expansión de capacidad de licuefacción LNG. Requiere paquetes masivos de válvulas API 6D para servicio criogénico, ESD, alta presión y líneas de rundown. AMPO Poyam ya supera 20.000 válvulas instaladas en instalaciones Cheniere, confirmando el estándar técnico aplicable.",
-      "capex": "No publicado (proyecto multi-billón USD estimado)",
-      "source_url": "https://www.nextmsc.com/news/cheniere-sabine-pass-fid-supports-oil-gas-epc-market"
+      "companies": "Worley (EPC), CP2 LNG LLC (Owner)",
+      "location": "Cameron Parish, Louisiana, USA",
+      "description": "Worley adjudicado contrato EPC para expansión CP2 LNG en noviembre 2026. Proyecto de licuefacción de GNL en Gulf Coast que requerirá válvulas API 6D criogénicas a -196°C, bolas inox forjadas, actuadores y skids de medición. Procurement de componentes forjados tier-2 esperado inicio 2027.",
+      "capex": "No público (proyecto de escala multi-billion USD típico en LNG)",
+      "source_url": "https://valve-world-americas.com/tag/lng/feed"
     },
     {
-      "name": "Sempra Port Arthur LNG North Expansion",
+      "name": "FortisBC Tilbury LNG Facility Expansion",
+      "phase": "ejecucion",
+      "companies": "FortisBC (Owner/Operator)",
+      "location": "Delta, British Columbia, Canada",
+      "description": "FortisBC avanza con la expansión de la instalación LNG de Tilbury para aumentar capacidad de licuefacción y almacenamiento. Requiere válvulas criogénicas, ESD y de control para líneas de GNL a bajas temperaturas. Acceso desde AFG Michigan bajo USMCA sin aranceles.",
+      "capex": "No público",
+      "source_url": "https://valve-world-americas.com/tag/lng/feed"
+    },
+    {
+      "name": "Exxon Mobil Baytown Ethylene Plant (Anunciado)",
       "phase": "planificacion",
-      "companies": "Sempra Infrastructure (Owner) / EPC por seleccionar",
-      "location": "Port Arthur, Texas, USA",
-      "description": "Pre-filing ante FERC iniciado en agosto 2026, con aplicación formal esperada en julio 2027. Proyecto LNG de exportación que requerirá proveedores con calificaciones para servicio criogénico, alta presión, ESD y aplicaciones críticas. AVL no publicada aún — ventana ideal de entrada para homologación temprana de bolas inox forjadas.",
-      "capex": "No publicado",
-      "source_url": "https://globalflowcontrol.com/newsroom/sempra-advances-port-arthur-lng-north-expansion"
-    },
-    {
-      "name": "America First Refinery — Port of Brownsville (Greenfield)",
-      "phase": "ejecucion",
-      "companies": "America First Refining / Reliance Industries (Owner) / Matrix Services (Contractor FEED)",
-      "location": "Port of Brownsville, Texas, USA",
-      "description": "Primera refinería nueva construida desde cero en USA en 50 años. Capacidad de 60 millones de barriles. Proceso con hidrógeno intensivo. Groundbreaking Q2 2026. Requiere válvulas inox para servicio H2, alta temperatura y alta presión en unidades de proceso. Procurement de valve packages esperado 2027-2028.",
-      "capex": "No publicado (estimado >$5B para capacidad de 60Mbbl)",
+      "companies": "Exxon Mobil Corp. (Owner)",
+      "location": "Baytown, Texas, USA",
+      "description": "Planta de etileno de nueva construcción con feedstock gas natural, start previsto 2031. Anunciada en noviembre 2026. Requerirá válvulas de bola inox para proceso petroquímico en servicio corrosivo. Ciclo FEED esperado 2027-2028. EPC por contratar.",
+      "capex": "No público (escala billion USD estimada para planta petroquímica greenfield)",
       "source_url": "https://worldtradepro.com/projects/united-states/refining-petrochemicals"
     },
     {
-      "name": "Rio Grande LNG — Construcción activa + MRO continuo",
+      "name": "Lake Charles Methanol II Plant",
+      "phase": "planificacion",
+      "companies": "Lake Charles Methanol II LLC (Owner)",
+      "location": "Lake Charles, Louisiana, USA",
+      "description": "Planta de metanol con feedstock gas natural, start previsto 2029. Anunciada en noviembre 2026. Requiere válvulas inox para servicio metanol/gas de síntesis con especificaciones NACE MR0175. EPC y procurement por definir.",
+      "capex": "No público",
+      "source_url": "https://worldtradepro.com/projects/united-states/refining-petrochemicals"
+    },
+    {
+      "name": "Sabine Pass LNG Berth Expansion — Contrato adicional AMPO",
       "phase": "ejecucion",
-      "companies": "NextDecade (Owner) / AMPO POYAM VALVES (proveedor de válvulas principal)",
-      "location": "Brownsville, Texas, USA",
-      "description": "15.000 válvulas suministradas por AMPO Poyam en julio 2026. Proyecto en construcción activa con demanda continua de bolas de reemplazo, spare parts y MRO. Oportunidad de entregar bolas inox forjadas tanto a AMPO como directamente al operador para stock de mantenimiento.",
-      "capex": "~$18B (proyecto total)",
-      "source_url": "https://valve-world-americas.com/tag/lng/feed"
+      "companies": "Cheniere Energy (Owner/Operator), AMPO POYAM VALVES (Valve Supplier)",
+      "location": "Sabine Pass, Texas, USA",
+      "description": "Nuevo contrato adjudicado a AMPO POYAM VALVES para suministro adicional de válvulas en la expansión del berth de Sabine Pass, que añadirá 180 cargamentos LNG anuales (total 580/año). Supera 20.000 válvulas AMPO instaladas en Cheniere. Genera oportunidad MRO continua y de sub-suministro de bolas forjadas inox.",
+      "capex": "No público (componente de expansión portuaria LNG)",
+      "source_url": "https://www.ampo.com/new/ampo-poyam-valves-awarded-new-contract-supply-additional-valves-sabine-pass-lng-berth-expansion"
     }
   ],
   "risks": [
     {
-      "title": "Ciclos de homologación con majors y EPCs: 12-24 meses para entrar en AVL de Bechtel/Cheniere",
+      "title": "Ciclos de homologación con Majors y EPCs: 12-24 meses para primera aprobación en lista de proveedores",
       "impact": "Alto",
-      "description": "Los procesos de aprobación de proveedores (AVL) con EPCs como Bechtel y operadores como Cheniere o Sempra requieren entre 12 y 24 meses incluyendo auditorías de planta, qualificación de materiales, pruebas API/NACE y aprobación de ingeniería. El FID de Sabine Pass ya se emitió, lo que significa que el procurement de válvulas activo comenzará en 1-3 meses. AFG puede llegar tarde si no tiene pre-aprobación con fabricantes de válvulas homologados.",
-      "mitigation": "Contactar INMEDIATAMENTE a AMPO Poyam, Flowserve y Cameron/SLB para iniciar proceso de qualificación como proveedor de bolas inox. Priorizar entrada como sub-tier 2 a través de fabricante de válvulas ya homologado antes de intentar entrada directa como tier 1."
+      "description": "Para participar en proyectos como CP2 LNG (Worley EPC), Exxon Baytown o FortisBC, AFG debe estar en la Approved Vendor List (AVL) del fabricante de válvulas tier-1 o del EPC. Los ciclos de homologación con majors (Bechtel, Worley, Fluor) y con fabricantes de válvulas API (Cameron/SLB, Flowserve, Emerson) típicamente requieren 12-24 meses de auditorías, qualificación de producto y aprobación técnica, incluyendo certificaciones API 6D y NACE MR0175.",
+      "mitigation": "Iniciar proceso de pre-calificación inmediato con fabricantes de válvulas tier-1 ya activos en proyectos LNG USA (AMPO, PJ Valves). Preparar dossier técnico con certificaciones API/NACE vigentes, trazabilidad de material 316L, y casos de uso comparables en oil & gas europeo. Priorizar homologaciones con tier-1 que ya tienen contratos activos antes de intentar homologación directa con EPCs."
     },
     {
-      "title": "Certificaciones API 6D y NACE MR0175: requisito no negociable para LNG y sour service",
+      "title": "Competencia china post-arancel: traslado de producción a terceros países (Vietnam, India) para eludir Section 301",
       "impact": "Alto",
-      "description": "Las bolas inox forjadas para válvulas en servicio LNG (criogénico), ESD y sour gas deben cumplir API 6D, NACE MR0175/ISO 15156 y en muchos casos ASME B16.34. Sin estas certificaciones documentadas y vigentes para bolas ~4\" inox, AFG no puede entrar en ningún proyecto LNG ni refinería. La escasez de stainless 316L en USA (mills llenos hasta 2027) no es suficiente diferenciador sin el soporte certificatorio.",
-      "mitigation": "Verificar estado actual de certificaciones API/NACE para bolas inox forjadas ~4\". Si hay gaps, iniciar proceso de certificación con organismo acreditado USA (API monogram) en Q1 2027. Preparar MTRs (Material Test Reports) y documentación de trazabilidad de calor para cada lote."
+      "description": "Aunque los aranceles Section 301 + Section 232 + anti-dumping elevan el coste de bolas forjadas chinas importadas directamente a USA (42.5%+ sobre válvulas de acero), fabricantes chinos están relocalizando producción a Vietnam, India o México para eludir los aranceles y mantener precio bajo. Esto reduce la ventaja de precio de AFG Michigan frente a competencia asiática indirecta en el mercado USA.",
+      "mitigation": "Posicionarse en el segmento donde precio no es el único diferenciador: certificaciones API 6D, NACE MR0175, trazabilidad de material (mill certificates 316L USA/UE), y cumplimiento Buy American/ITAR donde aplique. Comunicar activamente la ventaja de manufactura USA (Michigan) para proyectos con requerimientos de contenido local o financiación federal."
     },
     {
-      "title": "Competencia de AMPO Poyam como integrador vertical: fabrica bolas y válvulas completas",
+      "title": "Volatilidad de precios y disponibilidad de 316L stainless steel en USA — riesgo de ruptura de suministro en pico de demanda",
       "impact": "Medio",
-      "description": "AMPO Poyam, con más de 20.000 válvulas en instalaciones Cheniere y contratos activos en Rio Grande LNG y Sabine Pass, es un fabricante integrado verticalmente que probablemente produce sus propias bolas inox forjadas internamente. Esto reduce el mercado addressable de sub-proveedores para los proyectos donde AMPO es fabricante principal de válvulas.",
-      "mitigation": "Focalizar en fabricantes de válvulas USA que no tienen integración vertical de forja (Flowserve, Velan, Neway, PJ Valves) y que necesitan bolas forjadas externas. Posicionarse como proveedor de respaldo americano para AMPO en caso de picos de demanda o restricciones de capacidad."
+      "description": "Los mills de acero inox en USA tienen slots comprometidos hasta early 2027 con señales de extensión. La demanda estructural de 316L para proyectos LNG (CP2, Sabine Pass Berth, FortisBC) y petroquímicos (Baytown, Lake Charles) coincide con capacidad doméstica limitada. Los precios están sujetos a fluctuaciones por alloy surcharges (níquel) y medidas arancelarias. Un pico de demanda en 2027 podría impactar el programa de producción de AFG Michigan.",
+      "mitigation": "Asegurar contratos de suministro de 316L a largo plazo con mills domésticos USA (Allegheny, North American Stainless) o proveedores europeos con importación planificada bajo Section 232 (gestión de costes). Mantener stock buffer estratégico de materia prima para 60-90 días de producción. Evaluar proveedores alternativos certificados en India (Bharat Forge) para diversificación."
     },
     {
-      "title": "Volatilidad de precios de aleaciones de níquel: impacto en coste de 316L y competitividad de oferta",
+      "title": "Riesgo de misapplication técnica: especificación de bolas inox en servicio no compatible (alta temperatura, abrasivo)",
       "impact": "Medio",
-      "description": "Los surcharges de aleación en acero inoxidable están ligados al precio del níquel, que mantuvo presión a la baja en 2025 pero mostró rebote en Q1 2026. Cualquier spike en precios de Ni afecta directamente el coste de bolas en 316L. Con mills USA al límite de capacidad (slots hasta 2027), el riesgo de incremento de precios de materia prima es real para H1 2027.",
-      "mitigation": "Establecer contratos marco con proveedores de acero 316L (European + North American dual-source) para asegurar precio y disponibilidad. Incluir cláusulas de ajuste de aleación indexadas en contratos con clientes para transferir parte del riesgo de precio de Ni."
+      "description": "El mercado muestra presión creciente sobre calidad de componentes tras incidentes documentados (OSHA, CSB). Fabricantes de válvulas como Cameron (SLB) especifican su Orbit Rising Stem Ball Valve para aplicaciones de alta temperatura/abrasivas donde bolas convencionales fallan. Si AFG provee bolas para aplicaciones fuera de su envelope de diseño (temperatura, media corrosivo específico), existe riesgo de fallo en campo que impacte reputación y posible litigación.",
+      "mitigation": "Establecer proceso interno de revisión técnica de aplicación para cada pedido (temperature rating, media compatibility, pressure class). Documentar claramente el envelope de aplicación recomendado para bolas 316L ~4\"/~10kg. Coordinar con el fabricante de válvulas cliente los parámetros de operación antes de confirmar suministro en aplicaciones críticas (H2 service, alta temperatura, FPSO offshore)."
     }
   ],
   "actions": [
     {
-      "target": "Bechtel Energy Inc. / Cheniere Energy — Procurement Team Sabine Pass Expansion",
+      "target": "Worley Procurement / Supply Chain",
       "type": "urgente",
-      "description": "FID emitido el 1 diciembre 2026. Contactar en las próximas 2 semanas al equipo de procurement de Bechtel para la SPL Expansion con el objetivo de identificar fabricantes de válvulas en su AVL que necesiten bolas inox forjadas ~4\" como sub-proveedores. Enviar ficha técnica de bolas inox forjadas Michigan con certificaciones disponibles, lead times y referencias LNG.",
+      "description": "Contactar al equipo de procurement de Worley para el proyecto CP2 LNG adjudicado en noviembre 2026. Objetivo: obtener información sobre los fabricantes de válvulas tier-1 aprobados para el proyecto y el proceso de pre-calificación de sub-proveedores de componentes forjados. Preparar dossier técnico AFG Michigan con certificaciones API 6D, NACE MR0175, capacidad de producción y casos de referencia en LNG. La ventana de pre-calificación óptima es Q1-Q2 2027.",
       "signals": [
-        "FID Cheniere Sabine Pass emitido 1-dic-2026",
-        "NTP completo a Bechtel",
-        "AMPO 20.000+ válvulas en Cheniere confirma estándar técnico aplicable"
+        "Worley adjudicado EPC CP2 LNG noviembre 2026",
+        "Proyectos LNG USA en pico de procurement 2026-2027",
+        "AFG Michigan sin barrera arancelaria ni logística"
       ],
-      "url": "https://www.nextmsc.com/news/cheniere-sabine-pass-fid-supports-oil-gas-epc-market"
+      "url": "https://valve-world-americas.com/tag/lng/feed"
     },
     {
-      "target": "AMPO POYAM VALVES — Supply Chain / Purchasing",
-      "type": "partnership",
-      "description": "AMPO es el fabricante de válvulas más activo en LNG USA (Sabine Pass + Rio Grande + más de 20.000 unidades). Proponer acuerdo de suministro preferente de bolas inox forjadas ~4\" desde Michigan para sus proyectos USA activos. Destacar ventaja de lead time desde Michigan vs. producción interna en España (sin flete transatlántico, sin CBAM, sin incertidumbre arancelaria). Solicitar reunión técnica en enero 2027.",
+      "target": "PJ Valves (PJV) — Director de Compras / Supply Chain USA",
+      "type": "urgente",
+      "description": "Contactar a PJ Valves tras su contrato de $650,000 con EPC para proyecto LNG New Jersey. Propuesta: AFG Michigan como sub-proveedor de bolas forjadas inox 316L ~4\"/~10kg para el proyecto en curso y para futuros contratos LNG USA. PJV ya tiene el canal EPC establecido; AFG aporta manufactura local USA, certificaciones API/NACE y trazabilidad. Solicitar reunión técnica y enviar muestras para cualificación. Es la acción de mayor probabilidad de conversión rápida.",
       "signals": [
-        "Contrato adicional Sabine Pass Berth Expansion nov-2026",
-        "15.000 válvulas Rio Grande LNG jul-2026",
-        "CBAM €98.50/t CO₂ encarece producción europea"
+        "PJV gana contrato LNG $650K con EPC mayor en USA",
+        "PJV tiene HQ UK pero opera en USA",
+        "Modelo sub-proveedor bolas replicable desde AMPO"
+      ],
+      "url": "https://www.gasworld.com/story/pj-valves-wins-650000-contract-for-lng-project/2085939.article"
+    },
+    {
+      "target": "AMPO POYAM VALVES — Supply Chain / Purchasing Director",
+      "type": "partnership",
+      "description": "Iniciar conversación formal con AMPO para posicionar AFG Michigan como proveedor homologado de bolas forjadas inox para el programa MRO de las >20.000 válvulas instaladas en Cheniere (Sabine Pass + Berth Expansion). AMPO tiene un volumen recurrente y creciente de bolas de reposición. AFG Michigan puede ofrecer ventaja logística (mismo continente, sin aranceles), certificaciones API y tiempos de entrega competitivos frente a suministro desde España. Proponer acuerdo de suministro preferente.",
+      "signals": [
+        "AMPO supera 20.000 válvulas en Cheniere",
+        "Nuevo contrato Berth Expansion amplía flota instalada",
+        "MRO recurrente requiere bolas de reposición certificadas"
       ],
       "url": "https://www.ampo.com/new/ampo-poyam-valves-awarded-new-contract-supply-additional-valves-sabine-pass-lng-berth-expansion"
     },
     {
-      "target": "Sempra Infrastructure — Vendor Development / Port Arthur LNG North",
+      "target": "Fabricantes de válvulas tier-1 activos en Michigan / Midwest — Flowserve, Emerson, Parker Hannifin",
       "type": "distribucion",
-      "description": "Pre-filing FERC agosto 2026, aplicación formal julio 2027. La AVL no está consolidada. Iniciar proceso de registro como proveedor de bolas inox forjadas en el sistema de vendor management de Sempra Infrastructure ahora, antes de que se cierre la lista de proveedores pre-calificados para el FEED. Enviar documentation package: certificaciones API, NACE, referencias LNG, capacidad Michigan.",
+      "description": "Contactar a los departamentos de supply chain de Flowserve, Emerson y Parker Hannifin (todos con operaciones en USA) para cualificar a AFG Michigan como proveedor aprobado de bolas forjadas inox. Estos tres fabricantes cubren la mayoría de los proyectos oil & gas, LNG y petroquímicos en USA como tier-1. La proximidad geográfica de AFG Michigan facilita auditorías de planta y reduce lead times. Preparar caso de negocio con análisis total cost of ownership vs. fuentes asiáticas post-arancel.",
       "signals": [
-        "Sempra FERC pre-filing ago-2026",
-        "AVL no publicada = ventana abierta",
-        "Aplicación formal prevista jul-2027"
+        "Flowserve, Emerson, Parker top-3 fabricantes válvulas USA",
+        "Aranceles 42.5% sobre válvulas chinas favorecen sourcing doméstico",
+        "Michigan: hub manufacturero con relaciones industriales establecidas"
       ],
-      "url": "https://globalflowcontrol.com/newsroom/sempra-advances-port-arthur-lng-north-expansion"
+      "url": "https://www.procamlock.com/top-industrial-valve-manufacturer-in-usa"
     },
     {
-      "target": "Flowserve Corporation — Global Sourcing / Valve Components",
-      "type": "partnership",
-      "description": "Flowserve es el mayor fabricante USA de válvulas de bola para oil & gas sin integración vertical completa de forja de bolas inox. Con múltiples proyectos LNG, refinerías y midstream en cartera, necesita bolas forjadas inox de proveedores calificados USA. Proponer acuerdo marco de suministro de bolas ~4\" inox desde Michigan con API documentation package. Flowserve tiene plantas en Texas y está en AVL de prácticamente todos los EPCs activos en USA.",
-      "signals": [
-        "Flowserve #1 en ranking valve manufacturers USA 2026",
-        "Múltiples proyectos LNG activos USA",
-        "Escasez 316L USA favorece proveedor local Michigan"
-      ],
-      "url": "https://www.flowserve.com"
-    },
-    {
-      "target": "Matrix Services Company — Procurement / America First Refinery Brownsville",
+      "target": "FortisBC Supply Chain / Procurement",
       "type": "comunicacion",
-      "description": "Matrix Services está como contratista FEED para la primera refinería nueva en USA en 50 años (Port of Brownsville). El proyecto avanzará a EPC en 2027. Contactar al equipo de procurement de Matrix para registrar a AFG como proveedor de bolas inox forjadas para válvulas de servicio H2 y alta temperatura. Las refinerías H2 requieren inox de alta calidad con NACE MR0175.",
+      "description": "Contactar a FortisBC para identificar los fabricantes de válvulas criogénicas aprobados para la expansión Tilbury LNG y obtener información sobre el proceso de pre-calificación de sub-proveedores. AFG Michigan suministraría desde USA bajo USMCA sin aranceles al mercado canadiense. Enviar presentación técnica de capacidades con foco en certificaciones criogénicas y trazabilidad 316L. Objetivo: pre-calificación antes del freeze de ingeniería del proyecto.",
       "signals": [
-        "Groundbreaking Q2 2026",
-        "FEED activo con Matrix Services",
-        "Capacidad 60Mbbl — proyecto multi-billion USD"
+        "FortisBC avanza expansión Tilbury LNG julio 2026",
+        "USMCA elimina aranceles USA-Canadá para manufactura Michigan",
+        "Proyecto LNG canadiense con baja competencia de proveedores USA especializados"
       ],
-      "url": "https://worldtradepro.com/projects/united-states/refining-petrochemicals"
+      "url": "https://valve-world-americas.com/tag/lng/feed"
     },
     {
-      "target": "Compradores industriales USA de acero 316L — comunicación de disponibilidad inmediata",
-      "type": "comunicacion",
-      "description": "Con mills domésticos de acero inox llenos hasta 2027, publicar comunicación activa en LinkedIn, boletines sectoriales y directorios API sobre disponibilidad de bolas inox forjadas ~4\" desde stock Michigan con entrega inmediata. Posicionar a AFG como solución a la crisis de disponibilidad de 316L en USA. Incluir certificaciones disponibles y capacidad de entrega en semanas vs. meses de un mill.",
+      "target": "Mills de acero inox 316L USA — North American Stainless / Allegheny Technologies",
+      "type": "urgente",
+      "description": "Asegurar contratos de suministro de materia prima 316L para H1 2027 de forma inmediata dado el estado de escasez reportado (slots comprometidos hasta early 2027). La coincidencia de múltiples proyectos LNG en fase de procurement activo (CP2, Sabine Pass Berth, FortisBC) creará pico de demanda de bolas forjadas 316L en 2027. Sin aseguramiento de materia prima ahora, AFG no podrá cumplir con compromisos de entrega en la ventana crítica.",
       "signals": [
-        "Mills USA 316L saturados hasta early 2027",
-        "Stainless buyers scramble — SMR dic-2026",
-        "AFG Michigan = entrega sin barrera logística"
+        "Mills USA llenos hasta early 2027",
+        "Múltiples proyectos LNG en procurement simultáneo 2027",
+        "Escasez 316L reportada por múltiples fuentes en octubre-diciembre 2026"
       ],
       "url": "https://www.stainless.club/industry-news/read/US-stainless-buyers-scramble-as-2026-mill-availability-dries-up.html"
     }
   ],
   "potential_clients": [
     {
-      "name": "Bechtel Energy Inc.",
+      "name": "Worley",
       "type": "EPC",
-      "url": "https://www.bechtel.com",
-      "city": "Reston, Virginia, USA",
-      "lat": 38.9517,
-      "lng": -77.3561,
-      "reason": "EPC responsable de Cheniere Sabine Pass LNG Expansion con NTP emitido en diciembre 2026. Bechtel gestiona el procurement de valve packages y aprueba sub-proveedores de componentes forjados. Acceso directo desde Michigan sin restricciones logísticas.",
+      "url": "https://www.worley.com",
+      "city": "Houston, TX",
+      "lat": 29.7604,
+      "lng": -95.3698,
+      "reason": "EPC adjudicado para CP2 LNG Expansion (noviembre 2026). Gestiona el procurement de válvulas API 6D criogénicas y componentes forjados inox para el proyecto. Acceso directo desde AFG Michigan sin barreras.",
       "priority": "Alta"
     },
     {
-      "name": "Cheniere Energy",
+      "name": "PJ Valves",
+      "type": "OEM",
+      "url": "https://www.pjvalves.com",
+      "city": "Aberdeen / New Jersey, USA",
+      "lat": 40.4774,
+      "lng": -74.2591,
+      "reason": "Fabricante especialista de válvulas que acaba de ganar contrato $650K con EPC mayor para proyecto LNG en New Jersey. Canal tier-1 EPC ya establecido; AFG puede ser sub-proveedor de bolas forjadas inox para este y futuros contratos.",
+      "priority": "Alta"
+    },
+    {
+      "name": "FortisBC",
       "type": "Operator",
-      "url": "https://www.cheniere.com",
-      "city": "Houston, Texas, USA",
-      "lat": 29.7604,
-      "lng": -95.3698,
-      "reason": "Mayor operador LNG de USA, con FID emitido para Sabine Pass Expansion y más de 20.000 válvulas ya instaladas de estándar inox forjado. Define los estándares técnicos de válvulas y bolas para todos sus proyectos a través de su AVL corporativa.",
+      "url": "https://www.fortisbc.com",
+      "city": "Surrey, British Columbia, Canada",
+      "lat": 49.1913,
+      "lng": -122.849,
+      "reason": "Operador avanzando expansión LNG Tilbury (julio 2026). Requiere válvulas criogénicas y ESD forjadas inox. Acceso desde Michigan bajo USMCA sin aranceles al mercado canadiense.",
+      "priority": "Media"
+    },
+    {
+      "name": "Flowserve Corporation",
+      "type": "OEM",
+      "url": "https://www.flowserve.com",
+      "city": "Irving, TX",
+      "lat": 32.814,
+      "lng": -96.9489,
+      "reason": "Top-1 fabricante de válvulas de bola y control para oil & gas en USA. Tier-1 ante EPCs en proyectos LNG, refinerías y petroquímica. Cualificación AFG como proveedor de bolas forjadas 316L daría acceso a múltiples proyectos simultáneos.",
+      "priority": "Alta"
+    },
+    {
+      "name": "Emerson Electric Co.",
+      "type": "OEM",
+      "url": "https://www.emerson.com",
+      "city": "St. Louis, MO",
+      "lat": 38.627,
+      "lng": -90.1994,
+      "reason": "Fabricante de válvulas de bola, control y actuadores para oil & gas, LNG, petroquímica. Presencia en >150 países con +130 plantas. Cualificación de AFG Michigan como proveedor de componentes forjados inox abre acceso masivo a proyectos USA.",
       "priority": "Alta"
     },
     {
       "name": "AMPO POYAM VALVES",
       "type": "OEM",
       "url": "https://www.ampo.com",
-      "city": "Aretxabaleta, Gipuzkoa, Spain (con operaciones USA)",
-      "lat": 43.0247,
-      "lng": -2.5006,
-      "reason": "Fabricante de válvulas más activo en proyectos LNG USA (Sabine Pass, Rio Grande, más de 20.000 unidades en Cheniere). Potencial cliente de bolas inox forjadas Michigan para proyectos USA, eliminando logística transatlántica y costes CBAM.",
+      "city": "Idiazabal, Gipuzkoa / Houston TX (USA office)",
+      "lat": 29.7604,
+      "lng": -95.3698,
+      "reason": "Suministrador de >20.000 válvulas a Cheniere (Sabine Pass + Berth Expansion). Genera volumen recurrente de MRO de bolas forjadas inox. AFG Michigan puede ofrecer ventaja logística y de lead time como proveedor local USA vs. suministro desde España.",
       "priority": "Alta"
     },
     {
-      "name": "Flowserve Corporation",
+      "name": "SLB (Cameron)",
       "type": "OEM",
-      "url": "https://www.flowserve.com",
-      "city": "Irving, Texas, USA",
-      "lat": 32.814,
-      "lng": -96.9489,
-      "reason": "Mayor fabricante USA de válvulas de bola para oil & gas, en AVL de todos los EPCs y operadores principales. Requiere bolas inox forjadas para su línea de válvulas trunnion y floating. Presencia en prácticamente todos los proyectos LNG, refinería y midstream activos en USA.",
-      "priority": "Alta"
+      "url": "https://www.slb.com",
+      "city": "Houston, TX",
+      "lat": 29.7604,
+      "lng": -95.3698,
+      "reason": "Cameron (SLB) especificado directamente en engineering standards de midstream y LNG para válvulas de bola de alta criticidad. Tier-1 en offshore, pipelines y LNG. Cualificación de bolas forjadas AFG 316L como componente para línea Orbit o standard abre mercado de alta especificación.",
+      "priority": "Media"
     },
     {
-      "name": "Sempra Infrastructure",
+      "name": "Exxon Mobil Corporation",
       "type": "Operator",
-      "url": "https://www.semprainfrastructure.com",
-      "city": "Houston, Texas, USA",
-      "lat": 29.7604,
-      "lng": -95.3698,
-      "reason": "Dueño del proyecto Port Arthur LNG North Expansion con FERC pre-filing activo y aplicación formal en julio 2027. AVL no consolidada — ventana de entrada como proveedor de bolas inox forjadas antes del cierre de listas de proveedores calificados.",
-      "priority": "Alta"
-    },
-    {
-      "name": "Cameron (SLB)",
-      "type": "OEM",
-      "url": "https://www.slb.com/products-and-services/delivering-digital-at-every-stage/from-exploration-to-production/surface-and-subsea-production-systems/surface-trees-and-valves/cameron-valves",
-      "city": "Houston, Texas, USA",
-      "lat": 29.7604,
-      "lng": -95.3698,
-      "reason": "Cameron/SLB es fabricante de válvulas de bola de alta gama para oil & gas con especificación directa en proyectos midstream, offshore y LNG. Su Orbit Rising Stem Ball Valve y líneas trunnion requieren bolas inox forjadas de precisión. Presencia en AVL de majors y EPCs.",
-      "priority": "Alta"
-    },
-    {
-      "name": "Matrix Services Company",
-      "type": "EPC",
-      "url": "https://www.matrixservicecompany.com",
-      "city": "Tulsa, Oklahoma, USA",
-      "lat": 36.154,
-      "lng": -95.9928,
-      "reason": "Contratista FEED para America First Refinery en Port of Brownsville — primera refinería greenfield en USA en 50 años. Procurement de valve packages activo para proyecto H2 que requiere bolas inox forjadas con NACE MR0175. Ventana de entrada en 2027.",
-      "priority": "Media"
-    },
-    {
-      "name": "PJ Valves (PJV)",
-      "type": "OEM",
-      "url": "https://www.pjvalves.com",
-      "city": "Aberdeen, UK (con operaciones USA — New Jersey)",
-      "lat": 57.1497,
-      "lng": -2.0943,
-      "reason": "Fabricante especializado de válvulas LNG con contrato activo de $650K en proyecto LNG New Jersey. Suministra válvulas de bola, mariposa, compuerta y retención a EPCs en USA. Candidato natural para acuerdo de sub-suministro de bolas inox forjadas Michigan para sus proyectos USA activos y futuros.",
-      "priority": "Media"
+      "url": "https://corporate.exxonmobil.com",
+      "city": "Spring, TX",
+      "lat": 30.0799,
+      "lng": -95.4172,
+      "reason": "Owner del proyecto planta etileno Baytown (anunciado noviembre 2026, start 2031). Proyecto petroquímico de nueva construcción que requerirá válvulas inox para proceso. Contacto temprano para inclusión en pre-qualification process de cara al FEED 2027-2028.",
+      "priority": "Baja"
     }
   ],
   "sources": [
