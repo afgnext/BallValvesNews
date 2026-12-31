@@ -1,360 +1,343 @@
 {
-  "date": "30 December 2026",
+  "date": "31 December 2026",
   "summary": {
-    "key_signal": "Oleada de FIDs LNG en USA (Cheniere Sabine Pass $4.69B + Sempra Port Arthur North + Rio Grande LNG Trains 4-5) abre ventana de suministro masivo de bolas para válvulas críticas con planta Michigan como ventaja competitiva frente a China post-arancel",
-    "market_temp": 82
+    "key_signal": "El primer gran proyecto de refinería nueva en USA en 50 años (Brownsville, Texas) entra en FEED con Fluor, abriendo una ventana crítica de homologación para suministradores de bolas para válvulas de acero inox antes de que se consolide el AVL en 2027.",
+    "market_temp": 78
   },
   "opportunities": [
     {
-      "title": "Cheniere Sabine Pass Expansion — Train 7: paquete de válvulas en ejecución EPC con Bechtel",
-      "company": "Cheniere Energy / Bechtel Energy Inc.",
-      "location": "Sabine Pass, Louisiana, USA",
-      "type": "LNG — suministro componentes válvulas críticas EPC",
-      "description": "Cheniere emitió FID en noviembre 2026 y NTP completo a Bechtel para Train 7 (6.5-7 MTPA). Contrato EPC valorado en $4.69B. Bechtel inicia procurement de válvulas de aislamiento, ESD y criogénicas. AFG con planta en Michigan puede competir en bolas de acero inox para válvulas trunnion-mounted sin barrera logística frente a proveedores chinos gravados al 42.5%+.",
-      "probability": "Alta",
-      "tags": [
-        "LNG",
-        "EPC-Bechtel",
-        "FID-confirmado",
-        "ESD",
-        "API6D",
-        "NACE",
-        "arancel-China-42.5%"
-      ],
-      "source_url": "https://www.nextmsc.com/news/cheniere-sabine-pass-fid-supports-oil-gas-epc-market",
-      "source_title": "Oil & Gas EPC Industry Update: Cheniere Sabine Pass FID",
-      "date": "December 2, 2026"
-    },
-    {
-      "title": "Rio Grande LNG Trains 4 y 5 — Ampo Poyam entrega en curso: oportunidad de segunda línea de suministro",
-      "company": "NextDecade / Bechtel / Ampo Poyam Valves",
-      "location": "Rio Grande, Texas, USA",
-      "type": "LNG — suministro componentes para fabricante de válvulas tier-1",
-      "description": "Ampo Poyam suministra ~15,000 válvulas para los primeros cinco trenes de Rio Grande LNG. Train 4 en entrega desde julio 2026, Train 5 desde early 2027. Ampo requiere bolas forjadas de alta especificación en volumen. AFG Michigan puede posicionarse como proveedor de bolas inox ~4\" para batchs pendientes de Trains 4-5 y futuros Trains 6-8 (48 MTPA total).",
-      "probability": "Alta",
-      "tags": [
-        "LNG",
-        "Rio-Grande",
-        "Ampo-Poyam",
-        "15000-valvulas",
-        "Trains4-5",
-        "suministro-bolas",
-        "Texas"
-      ],
-      "source_url": "https://tradearabia.com/News/464941/Ampo-to-supply-15-000-valves-for-Rio-Grande-LNG-development",
-      "source_title": "Ampo to supply 15,000 valves for Rio Grande LNG development",
-      "date": "July 2026"
-    },
-    {
-      "title": "Sempra Port Arthur LNG North Expansion — pre-filing FERC agosto 2026: ventana de homologación anticipada",
-      "company": "Sempra Infrastructure",
-      "location": "Port Arthur, Texas, USA",
-      "type": "LNG — homologación anticipada lista de proveedores aprobados",
-      "description": "Sempra ha iniciado pre-filing FERC en agosto 2026 para Port Arthur LNG North Expansion. FID y aplicación formal esperados en julio 2027. No existe aún Approved Vendor List pública. Esta ventana pre-award es el momento óptimo para que AFG inicie contacto con EPCs precalificados (Bechtel, Fluor, KBR) y se incluya en AVL antes del cierre de licitaciones. Planta Michigan elimina cualquier riesgo de país de origen bajo Buy American provisions.",
-      "probability": "Media",
-      "tags": [
-        "LNG",
-        "Sempra",
-        "pre-FERC",
-        "AVL",
-        "homologacion-anticipada",
-        "Port-Arthur",
-        "FID-2027"
-      ],
-      "source_url": "https://globalflowcontrol.com/newsroom/sempra-advances-port-arthur-lng-north-expansion",
-      "source_title": "Sempra Advances Port Arthur LNG North Expansion - Global Flow Control",
-      "date": "December 2026"
-    },
-    {
-      "title": "ExxonMobil Beaumont Refinery Expansion $1.9B — paquete válvulas refinery-grade en inicio",
-      "company": "ExxonMobil",
-      "location": "Beaumont, Texas, USA",
-      "type": "Refinery — suministro bolas inox válvulas proceso crítico",
-      "description": "Proyecto de expansión de refinería Beaumont detectado en filings de diciembre 2026, valorado en USD 1.9B. Fase de ingeniería activa. Las expansiones de refinerías requieren válvulas de bola en servicio de hidrocarburos con bolas inox API 600/607. AFG puede dirigirse a EPCs asignados para precalificación de componentes forjados inox, con ventaja de manufactura doméstica frente a importaciones chinas sujetas a aranceles Sección 301 + 232.",
+      "title": "America First Refining — Brownsville Refinery: ventana FEED para homologación de componentes de válvulas",
+      "company": "America First Refining / Fluor Corporation / Reliance Industries",
+      "location": "Brownsville, Texas, USA",
+      "type": "Nuevo proyecto refinería — fase FEED",
+      "description": "Primera refinería de nueva construcción en USA en 50 años, diseñada para procesar ~60M barriles/año de shale oil del Permian Basin. FEED en curso con Fluor; inicio EPC previsto tras FEED de 12-18 meses. La fase FEED es el momento óptimo para que AFG inicie contacto con Fluor y el owner para incluirse en las AVL de válvulas de bola y sus componentes. Proceso de aprobación de licensor (Axens) ya cerrado, lo que acelera la definición de specs de materiales.",
       "probability": "Media",
       "tags": [
         "refinery",
-        "ExxonMobil",
-        "Beaumont",
-        "API600",
-        "API607",
-        "expansion-$1.9B",
-        "Texas"
+        "FEED",
+        "Fluor",
+        "Brownsville",
+        "API6D",
+        "nuevaconstruccion",
+        "Michigan"
+      ],
+      "source_url": "https://portfolio-pplus.com/SiteMains/Details/1469",
+      "source_title": "Site: Brownsville Refinery",
+      "date": "April 2026"
+    },
+    {
+      "title": "PJ Valves — contrato LNG New Jersey $650K: oportunidad de suministro de bolas inox a subcontratistas EPC en proyectos LNG activos USA",
+      "company": "PJ Valves (PJV)",
+      "location": "New Jersey, USA",
+      "type": "Contrato activo — suministro componentes válvulas LNG",
+      "description": "PJ Valves, proveedor especialista de válvulas con HQ en UK, ha ganado un contrato de $650K para suministrar válvulas (ball, butterfly, gate, globe, check) a un proyecto de modernización LNG en New Jersey adjudicado por un EPC major. PJ Valves es un potencial cliente directo para bolas de acero inox forjadas de AFG Michigan, ya que subcontrata componentes de precisión. La proximidad geográfica de Michigan a New Jersey y la ausencia de barreras arancelarias lo hacen estratégico.",
+      "probability": "Alta",
+      "tags": [
+        "LNG",
+        "subcontrato",
+        "PJValves",
+        "NewJersey",
+        "MRO",
+        "componentesbolas",
+        "Michigan"
+      ],
+      "source_url": "https://www.gasworld.com/story/pj-valves-wins-650000-contract-for-lng-project/2085939.article",
+      "source_title": "PJ Valves wins $650,000 contract for LNG project | gasworld",
+      "date": "2026"
+    },
+    {
+      "title": "CP2 LNG Expansion — Worley adjudicado como EPC: inicio de ciclo de homologación de proveedores para 2027",
+      "company": "Worley / CP2 LNG",
+      "location": "Louisiana, USA",
+      "type": "Nuevo contrato EPC — fase inicial",
+      "description": "Worley ha sido adjudicado como EPC para la expansión de CP2 LNG (noviembre 2026). El proyecto entra ahora en la fase de definición de listas de materiales y AVL. AFG debe contactar a Worley's procurement en Q1 2027 para posicionarse como suministrador de bolas de acero inox 316L para válvulas de bola de alta presión en servicio LNG criogénico, antes de que el AVL se cierre. La planta de Michigan elimina barreras de cualificación logística.",
+      "probability": "Media",
+      "tags": [
+        "LNG",
+        "Worley",
+        "EPC",
+        "CP2LNG",
+        "Louisiana",
+        "AVL",
+        "criogénico",
+        "API6D"
+      ],
+      "source_url": "https://valve-world-americas.com/tag/lng/feed",
+      "source_title": "LNG Archives - Valve World Americas",
+      "date": "November 2026"
+    },
+    {
+      "title": "FortisBC Tilbury LNG Expansion — mercado Canada fronterizo a Michigan: oportunidad de suministro cross-border sin restricciones",
+      "company": "FortisBC",
+      "location": "Delta, British Columbia, Canada",
+      "type": "Expansión LNG — fase avanzada",
+      "description": "FortisBC avanza con la expansión de su instalación LNG en Tilbury (julio 2026). Canada no impone aranceles adicionales sobre componentes de acero fabricados en USA (USMCA). La planta de AFG en Michigan puede suministrar bolas de acero inox 316L para válvulas criogénicas y de alta presión con ventaja competitiva sobre fabricantes europeos y asiáticos. El proyecto requiere válvulas calificadas para servicio LNG y ESD.",
+      "probability": "Media",
+      "tags": [
+        "LNG",
+        "Canada",
+        "FortisBC",
+        "USMCA",
+        "criogénico",
+        "ESD",
+        "Michigan",
+        "inox316L"
+      ],
+      "source_url": "https://valve-world-americas.com/tag/lng/feed",
+      "source_title": "LNG Archives - Valve World Americas",
+      "date": "July 2026"
+    },
+    {
+      "title": "Baytown Re-refinery Expansion (Blue Tide) — paquete de válvulas en etapa de factibilidad para suministradores calificados",
+      "company": "Blue Tide / Baytown",
+      "location": "Baytown, Texas, USA",
+      "type": "Expansión refinería — factibilidad",
+      "description": "El proyecto de expansión del re-refinery de Baytown (Blue Tide) se encuentra en etapa de factibilidad avanzada (noviembre 2026), según seguimiento de WorldTradePro. Los proyectos de re-refining tienen alta demanda de válvulas de bola en acero inox por los fluidos corrosivos procesados. AFG puede iniciar contacto con el equipo de ingeniería para posicionarse en el AVL durante esta fase pre-EPC.",
+      "probability": "Baja",
+      "tags": [
+        "refinería",
+        "BayTown",
+        "inox",
+        "factibilidad",
+        "Texas",
+        "API6D",
+        "Michigan"
       ],
       "source_url": "https://worldtradepro.com/projects/united-states/refining-petrochemicals",
       "source_title": "Refinery & Petrochemical Projects in the United States (2026): Tenders & Awards",
-      "date": "December 28, 2026"
-    },
-    {
-      "title": "6,065 proyectos de válvulas activos en USA — pipeline de oportunidades estructural para distribuidores industriales",
-      "company": "Múltiples operadores y EPCs — mercado USA",
-      "location": "USA — 10 estados con actividad activa",
-      "type": "Pipeline midstream/downstream — suministro bolas recurrente MRO y proyectos",
-      "description": "Industrial Atlas registra 6,065 filings activos de proyectos con requerimiento de válvulas en los últimos 12 meses en USA (2,512 en los últimos 90 días, $184.2B en valor declarado). Incluye refinerías, plantas LNG, pipelines y compressor stations. AFG Michigan puede establecer acuerdos de distribución con valve distributors especializados para capturar demanda recurrente de bolas de repuesto en este mercado.",
-      "probability": "Alta",
-      "tags": [
-        "pipeline-oportunidades",
-        "MRO",
-        "6065-proyectos",
-        "$184B",
-        "distribuidores",
-        "USA-amplio"
-      ],
-      "source_url": "https://industrialopatlas.com/industrial-projects/equipment/valves",
-      "source_title": "Valve Project Leads: Upcoming Projects by State (Dec 2026)",
-      "date": "December 9, 2026"
+      "date": "November 2026"
     }
   ],
   "alerts": [
     {
-      "level": "Critica",
-      "title": "Aranceles China sobre válvulas de acero al 42.5% confirmados a dic 2026 — ventana competitiva máxima para AFG Michigan",
-      "body": "HTS 8481.30.20.90 (válvulas de acero, check/nonreturn) desde China: 42.5% de arancel total (5% base + 25% Sección 301 + 12.5% Forced Labor). Tras la sentencia del Tribunal Supremo de febrero 2026 que eliminó los aranceles IEEPA (que llegaron al 145%), el stack final Sección 301 + Sección 122 se mantiene sustancial. Los compradores USA de válvulas y componentes chinos enfrentan sobrecostes estructurales que AFG Michigan no sufre. Comunicar activamente esta ventaja de precio neto a EPCs y distribuidores en Q1 2027.",
-      "source_url": "https://htshero.com/hts/8481.30.20.90",
-      "source_title": "HTS 8481.30.20.90: Check (nonreturn) valves, of steel – Duty Rates & Tariffs"
-    },
-    {
-      "level": "Critica",
-      "title": "Bechtel adjudicado como EPC en dos megaproyectos LNG simultáneos (Sabine Pass + Rio Grande) — riesgo de saturación de AVL si AFG no actúa en Q1 2027",
-      "body": "Bechtel está ejecutando simultáneamente Cheniere Sabine Pass Train 7 ($4.69B, NTP nov 2026) y Rio Grande LNG Trains 1-5. Los ciclos de aprobación de proveedores en Bechtel LNG suelen cerrarse 12-18 meses antes de las órdenes de compra de componentes. Si AFG no inicia el proceso de homologación antes de Q2 2027, quedará fuera de los paquetes de suministro activos. Acción inmediata: contactar Bechtel Houston Procurement para solicitar vendor qualification package.",
-      "source_url": "https://epcintel.com/insight/epc-market-of-the-week-united-states-of-america-203",
-      "source_title": "EPC Market of the Week: United States of America"
+      "level": "Alta",
+      "title": "CBAM UE operativo desde enero 2026: coste de carbono ~€99/t sobre acero importado en Europa puede encarece competidores europeos de AFG en mercado USA",
+      "body": "El mecanismo CBAM entró en fase definitiva el 1 enero 2026, con precio de certificado de €98.50/tCO2 en agosto 2026. Fabricantes europeos de bolas de acero inox que exportan a USA ahora soportan este coste adicional en su input de acero, deteriorando su competitividad en precio. AFG Michigan compra acero en mercado norteamericano sin exposición a CBAM, lo que representa una ventaja de coste estructural frente a competidores europeos que históricamente han presionado en precio.",
+      "source_url": "https://energy-solutions.co/supply-chain/risk-index/eu-carbon-border-adjustment-mechanism-cbam-carbon-tariffs-steel-aluminum-cement-fertilizers-electricity-hydrogen",
+      "source_title": "EU Carbon Border Adjustment Mechanism (CBAM) imposing carbon tariffs on imported steel — ESI"
     },
     {
       "level": "Alta",
-      "title": "Lead times de acero 316L en USA extendidos hasta early 2027 — riesgo de desabastecimiento para competidores, oportunidad si AFG tiene stock asegurado",
-      "body": "Compradores USA de 316L stainless steel reportan disrupciones de suministro y lead times extendidos a octubre 2026 (Ghinox). Las aranceles de acero 2026 (extensión Sección 232) crean escasez de coil inox en North America. Los fabricantes de bolas para válvulas que dependan de suministro spot tendrán problemas de entrega en H1 2027. AFG debe comunicar su ventaja de inventario gestionado desde Michigan y asegurar contratos de suministro de materia prima antes de Q1 2027.",
-      "source_url": "https://markets.financialcontent.com/wss/article/marketersmedia-2026-10-22-us-316l-stainless-steel-buyers-face-lead-time-challenges-ghinox-highlights-three-key-supply-considerations",
-      "source_title": "U.S. 316L Stainless Steel Buyers Face Lead Time Challenges: Ghinox"
+      "title": "Worley adjudicado EPC en CP2 LNG (nov 2026): ventana de 60-90 días para entrar en AVL antes del cierre de listas de materiales",
+      "body": "La adjudicación de Worley como EPC en CP2 LNG en noviembre 2026 abre una ventana crítica de 60-90 días para que AFG inicie contacto y presente credenciales. Los EPCs de LNG típicamente cierran sus AVL de componentes críticos en los 3-6 meses posteriores a la adjudicación. Pasada esa ventana, el ciclo de homologación puede extenderse 12-18 meses adicionales o resultar en exclusión del proyecto.",
+      "source_url": "https://valve-world-americas.com/tag/lng/feed",
+      "source_title": "LNG Archives - Valve World Americas"
     },
     {
       "level": "Media",
-      "title": "14% de incidentes de hydrocarbon release en USA citados por CSB involucran fallos de válvulas de bola — presión regulatoria sobre upgrades de MRO",
-      "body": "El U.S. Chemical Safety Board citó en 2023 fallos de válvulas de bola mal diagnosticadas en 14% de incidentes de liberación de hidrocarburos reportables. La presión de cumplimiento PSM/OSHA 1910.119 impulsa a operadores a reemplazar bolas con especificaciones subóptimas. AFG puede dirigirse a programas de MRO de operadores midstream y refinería con argumentación técnica sobre calidad de forja inox vs. fundición.",
+      "title": "Sector válvulas Michigan en declive de establecimientos: menor competencia local, mayor espacio para AFG en aprovisionamiento regional",
+      "body": "IBISWorld reporta que la industria de fabricación de válvulas en Michigan ha visto caer el número de establecimientos, aunque a ritmo menor que la media nacional. Los salarios están por debajo de la media nacional del sector. Esto indica menor competencia local directa para AFG en Michigan, con oportunidades de captar contratos de proximidad con clientes del Midwest y con EPCs que valoran sourcing doméstico para cumplimiento de contenido americano.",
+      "source_url": "https://www.ibisworld.com/united-states/industry/michigan/valve-manufacturing/13384",
+      "source_title": "Valve Manufacturing in Michigan Industry Analysis, 2026 — IBISWorld"
+    },
+    {
+      "level": "Critica",
+      "title": "Fallo en válvulas de bola citado en 14% de incidentes PSM en USA: presión regulatoria activa sobre upgrades de componentes críticos en oil & gas",
+      "body": "El U.S. Chemical Safety Board identificó fallos de válvulas de bola en el 14% de incidentes de hydrocarbon release reportables en 2023, con muchos en válvulas API 609 Class 300 operando fuera de su envelope validado. La presión regulatoria OSHA PSM y auditorías derivadas están forzando a operadores a revisar y actualizar componentes. AFG debe posicionarse como suministrador de bolas de precisión para válvulas de bola criticas con trazabilidad certificada, argumentando reducción de riesgo PSM como valor diferencial.",
       "source_url": "https://flowmachinery.com/valves/ball-valve-failure-analysis-root-causes-and-prevention-the-7",
       "source_title": "Ball Valve Failure Analysis: Root Causes & Prevention — FlowMachinery"
     }
   ],
   "projects": [
     {
-      "name": "Cheniere Sabine Pass Liquefaction (SPL) Expansion — Train 7",
+      "name": "America First Refining — Brownsville Refinery (Nueva construcción)",
+      "phase": "planificacion",
+      "companies": "America First Refining / Reliance Industries / Fluor Corporation / Axens",
+      "location": "Brownsville, Texas, USA",
+      "description": "Primera refinería de nueva construcción en USA en ~50 años. Capacidad: ~60M barriles/año de shale oil Permian. FEED en curso con Fluor (adjudicado abril 2026). Licensor de tecnología: Axens. Inicio EPC estimado tras FEED de 12-18 meses. Phase 1 producción objetivo 2027-2028. Requiere amplio paquete de válvulas de bola, incluyendo componentes en acero inox para servicios corrosivos.",
+      "capex": "No público (proyecto greenfield de gran escala)",
+      "source_url": "https://portfolio-pplus.com/SiteMains/Details/1469"
+    },
+    {
+      "name": "CP2 LNG Expansion — Worley EPC adjudicado",
+      "phase": "planificacion",
+      "companies": "CP2 LNG / Worley",
+      "location": "Louisiana, USA",
+      "description": "Proyecto de expansión LNG con Worley adjudicado como EPC en noviembre 2026. En fase de ingeniería básica y definición de AVL. Requerirá válvulas criogénicas API 6D, ESD y de alta presión para gas natural. Ventana de entrada para suministradores en Q1 2027.",
+      "capex": "No especificado en fuentes disponibles",
+      "source_url": "https://valve-world-americas.com/tag/lng/feed"
+    },
+    {
+      "name": "FortisBC Tilbury LNG Facility Expansion",
       "phase": "ejecucion",
-      "companies": "Cheniere Energy / Bechtel Energy Inc.",
-      "location": "Sabine Pass, Louisiana, USA",
-      "description": "FID positivo noviembre 2026, NTP completo emitido a Bechtel. Incluye séptimo tren de licuefacción, infraestructura de soporte y BOG reliquefaction facility. Capacidad adicional: 6.5-7 MTPA. Contrato EPC: $4.69B. Procurement de válvulas ESD, criogénicas y de aislamiento en curso con Bechtel Houston.",
-      "capex": "USD 4,690M",
+      "companies": "FortisBC",
+      "location": "Delta, British Columbia, Canada",
+      "description": "Expansión de la instalación LNG de Tilbury, en avance activo desde julio 2026. Proyecto en territorio canadiense con acceso USMCA para fabricantes en Michigan. Demanda de válvulas criogénicas, ESD y de alta presión para gas natural licuado. Suministradores con calificación API y NACE preferidos.",
+      "capex": "No especificado en fuentes disponibles",
+      "source_url": "https://valve-world-americas.com/tag/lng/feed"
+    },
+    {
+      "name": "Cheniere Sabine Pass LNG — EPC $4.69B con Bechtel (Train 7)",
+      "phase": "ejecucion",
+      "companies": "Cheniere Energy / Bechtel",
+      "location": "Cameron Parish, Louisiana, USA",
+      "description": "FID positivo noviembre 2026. Contrato EPC de $4.69B adjudicado a Bechtel para el tren 7 de licuefacción más infraestructura y BOG reliquefaction. Capacidad adicional 6.5-7 Mtpa. Proyecto en ejecución activa — ciclo de procurement de componentes en curso para suministradores en AVL.",
+      "capex": "$4,690,000,000",
       "source_url": "https://epcintel.com/insight/epc-market-of-the-week-united-states-of-america-203"
-    },
-    {
-      "name": "Rio Grande LNG — Trains 4 y 5 (NextDecade / Bechtel)",
-      "phase": "ejecucion",
-      "companies": "NextDecade / Bechtel / Ampo Poyam Valves",
-      "location": "Rio Grande, Texas, USA",
-      "description": "Proyecto LNG de exportación con capacidad planeada de 48 MTPA en 8 trenes. Ampo Poyam suministra ~15,000 válvulas para Trains 1-5. Train 4 en entrega desde julio 2026, Train 5 desde early 2027. Trains 6-8 en pipeline. Oportunidad para AFG como proveedor de bolas forjadas inox a Ampo Poyam u otros fabricantes de válvulas en el proyecto.",
-      "capex": "No público por tren — proyecto total multi-billion USD",
-      "source_url": "https://tradearabia.com/News/464941/Ampo-to-supply-15-000-valves-for-Rio-Grande-LNG-development"
-    },
-    {
-      "name": "Sempra Port Arthur LNG North Expansion",
-      "phase": "planificacion",
-      "companies": "Sempra Infrastructure",
-      "location": "Port Arthur, Texas, USA",
-      "description": "Pre-filing FERC iniciado agosto 2026. Aplicación formal esperada julio 2027. Proyecto LNG de exportación en expansión de la planta existente. No hay AVL pública aún. Requiere proveedores con experiencia LNG y cualificaciones para servicio criogénico, alta presión, ESD y aplicaciones críticas. Ventana de homologación anticipada abierta.",
-      "capex": "No declarado — fase pre-FERC",
-      "source_url": "https://globalflowcontrol.com/newsroom/sempra-advances-port-arthur-lng-north-expansion"
-    },
-    {
-      "name": "ExxonMobil Beaumont Refinery Expansion",
-      "phase": "planificacion",
-      "companies": "ExxonMobil",
-      "location": "Beaumont, Texas, USA",
-      "description": "Expansión de refinería detectada en filings públicos de diciembre 2026. Proyecto de gran escala en fase de ingeniería. Requiere válvulas de proceso para nuevas unidades de refino, con bolas inox en servicios de hidrocarburos bajo estándares API 600/607. EPC contractor no anunciado públicamente.",
-      "capex": "USD 1,900M",
-      "source_url": "https://worldtradepro.com/projects/united-states/refining-petrochemicals"
     }
   ],
   "risks": [
     {
-      "title": "Ciclos de homologación EPC con Bechtel de 12-18 meses bloquean acceso a proyectos LNG activos si AFG no actúa en Q1 2027",
+      "title": "Lead times extendidos de acero 316L en USA hasta early 2027: riesgo de rotura de stock para producción de bolas de AFG Michigan",
       "impact": "Alto",
-      "description": "Bechtel opera con listas de proveedores aprobados (AVL) que se cierran meses antes del inicio de procurement activo. Con Train 7 de Sabine Pass en ejecución desde nov 2026, el ciclo de homologación para componentes de bolas requiere inicio inmediato. Las certificaciones API 6D, NACE MR0175 y trazabilidad material son prerequisito mínimo.",
-      "mitigation": "Iniciar contacto formal con Bechtel Houston Procurement en enero 2027. Preparar vendor qualification package con certificaciones API 6D, NACE MR0175, MTRs 316L y referencias de proyectos LNG. Paralelamente contactar a Ampo Poyam como cliente intermediario para Rio Grande LNG Trains 4-5."
+      "description": "Múltiples fuentes (Ghinox, Linesight, SpecForge) reportan lead times extendidos en acero 316L en USA en Q4 2026, con surcharges de aleación en alza por nickel. Los compradores de 316L enfrentan semanas adicionales de espera. Para AFG Michigan, que depende de este material para bolas de ~10kg para válvulas oil & gas, una rotura de suministro puede impactar directamente en la capacidad de cumplir plazos de entrega con clientes EPC y operadores.",
+      "mitigation": "Asegurar contratos de suministro de 316L con volumen garantizado para H1 2027 con dos proveedores distintos. Evaluar stock estratégico de 3-4 meses en Michigan. Revisar clausulas de lead time en contratos con clientes para incluir buffer por restricciones de materia prima documentadas."
     },
     {
-      "title": "Competencia china post-arancel: proveedores reorientan hacia mercados no-USA (Europa, MENA) desplazando a AFG en esos mercados",
-      "impact": "Medio",
-      "description": "Con aranceles USA al 42.5% sobre válvulas de acero chinas, los fabricantes chinos de bolas redirigen agresivamente su capacidad hacia Europa (pre-CBAM con quotas de 18.3Mt y 50% sobre exceso desde jul 2026) y MENA. Esto puede crear presión de precios en mercados internacionales donde AFG también compita o tenga clientes europeos de la planta origen.",
-      "mitigation": "Focalizar estrategia comercial 2027 en mercado USA donde AFG tiene ventaja estructural de manufactura doméstica. Para mercados europeos, monitorizar impacto CBAM sobre costes de producción de competidores chinos como factor de nivelación."
-    },
-    {
-      "title": "Escasez de 316L en USA puede encarecer materia prima y alargar lead times de producción en Michigan",
-      "impact": "Medio",
-      "description": "Lead time challenges reportados por compradores USA de 316L stainless steel a octubre 2026 (Ghinox). La extensión de aranceles Sección 232 sobre acero importado en 2026 reduce disponibilidad de coil/billet inox en mercado spot norteamericano. Un aumento de demanda derivado de proyectos LNG podría tensar aún más el suministro en H1 2027.",
-      "mitigation": "Asegurar contratos de suministro de materia prima 316L con service centers o mills norteamericanos (Outokumpu Calvert, Acerinox Columbus) con horizonte de 12 meses. Evaluar cobertura de precio con acuerdos tipo take-or-pay para los volúmenes proyectados de proyectos LNG en cartera."
-    },
-    {
-      "title": "Riesgo de no-inclusión en AVL de nuevos proyectos por ausencia de historial documentado con majors USA",
+      "title": "Saturación de AVL de Bechtel en proyectos LNG simultáneos: riesgo de exclusión si AFG no actúa en Q1 2027",
       "impact": "Alto",
-      "description": "Los EPCs y operadores de LNG en USA (Bechtel, Fluor, KBR, Shell, Chevron) exigen historial de suministro previo en servicio equivalente para aprobar nuevos proveedores. Si AFG no tiene referencias documentadas en proyectos LNG o refinery de primer nivel en USA, el proceso de homologación puede extenderse 18-24 meses bloqueando el acceso a proyectos en ejecución actual.",
-      "mitigation": "Estrategia de entrada en dos fases: (1) Homologarse primero como proveedor Tier-2 ante fabricantes de válvulas ya aprobados (Ampo Poyam, PJ Valves, Flowserve) para ganar referencias de proyecto. (2) Usar esas referencias para solicitar homologación directa como Tier-1 ante Bechtel/Fluor en proyectos con horizon 2028+."
+      "description": "Bechtel gestiona simultáneamente dos megaproyectos LNG en ejecución (Sabine Pass Train 7 + Rio Grande Trains 4-5), con CP2 LNG de Worley también activo. Los equipos de procurement de EPCs en proyectos simultáneos tienden a congelar sus AVL rápidamente para gestionar la carga. Si AFG no ha iniciado el proceso de homologación formal con Bechtel y Worley antes de Q2 2027, es probable quedar excluido de los paquetes de suministro activos.",
+      "mitigation": "Iniciar proceso formal de registro de proveedor (vendor registration) con Bechtel Global Procurement y Worley Supply Chain en enero 2027. Preparar dossier técnico con certificaciones API/NACE, capacidad de planta Michigan, referencias de proyectos y trazabilidad de material. Designar un key account manager dedicado a EPCs de LNG."
+    },
+    {
+      "title": "Competidores chinos reorientan exportaciones hacia mercados terceros y reducen precios en USA vía triangulación post-arancel",
+      "impact": "Medio",
+      "description": "Con aranceles del 42.5% sobre válvulas de acero chinas en USA, fabricantes chinos pueden estar explorando triangulación a través de terceros países (México, India, Vietnam) para mantener presencia competitiva en el mercado norteamericano con precios agresivos. Aunque los aranceles formales son altos, el riesgo de dumping encubierto via país tercero es real para componentes de válvulas como bolas forjadas.",
+      "mitigation": "AFG debe enfatizar el origen fabricación USA (Michigan) como argumento de compliance Buy American y trazabilidad, especialmente en proyectos con financiación federal o contratos con majors con políticas de domestic content. Solicitar a clientes que exijan certificados de origen en sus licitaciones de componentes."
+    },
+    {
+      "title": "Ciclos de homologación con majors oil & gas: 12-24 meses de lag antes de primer pedido comercial significativo",
+      "impact": "Alto",
+      "description": "Las majors de oil & gas (ExxonMobil, Chevron, Shell) y los grandes EPCs (Bechtel, Fluor, Worley) requieren procesos de calificación de proveedor que incluyen auditorías de planta, revisión de sistema de calidad, pruebas de producto y aprobación de ingeniería. Este proceso puede durar de 12 a 24 meses. Para proyectos en FEED o inicio de EPC en 2026-2027, AFG necesita haber iniciado el proceso de homologación ahora para estar calificado cuando llegue el procurement activo.",
+      "mitigation": "Priorizar la obtención o renovación de certificaciones API Q1/Q2, NACE MR0175 e ISO 9001 con alcance explícito a bolas forjadas para válvulas de bola oil & gas. Iniciar proceso de vendor qualification con al menos 2 EPCs y 2 operadores majors en Q1 2027. Usar la planta Michigan como palanca para acelerar auditorías presenciales."
     }
   ],
   "actions": [
     {
-      "target": "Bechtel Energy Inc. — Houston Procurement (Sabine Pass Train 7 + Rio Grande LNG)",
+      "target": "Fluor Corporation — Procurement & Engineering, Brownsville Refinery FEED",
       "type": "urgente",
-      "description": "Iniciar en enero 2027 contacto formal con el equipo de procurement de Bechtel Houston para los paquetes de válvulas de los proyectos LNG activos. Enviar vendor qualification package con: certificaciones API 6D y NACE MR0175, MTRs de 316L forjado, capacidad de producción Michigan, lead times garantizados, lista de precios referencial. Solicitar inclusión en AVL para Sabine Pass Train 7 y posibles futuros trains.",
+      "description": "Contactar al equipo de Fluor encargado del FEED del Brownsville Refinery (America First Refining) para presentar a AFG Michigan como suministrador de bolas de acero inox 316L para válvulas de bola en servicio refinería. El momento óptimo es durante el FEED, cuando se definen las especificaciones de materiales y los listados de proveedores aprobados. Enviar dossier técnico con capacidad de planta Michigan, certificaciones API, rangos de producto (bolas ~4', ~10kg) y referencias de proyectos similares.",
       "signals": [
-        "Cheniere Sabine Pass FID confirmado dic 2026",
-        "NTP completo emitido a Bechtel",
-        "Contrato EPC $4.69B en ejecución",
-        "Ciclo homologación 12-18 meses"
+        "FEED adjudicado a Fluor en abril 2026",
+        "Project groundbreaking ceremonial Q2 2026",
+        "EPC procurement activo estimado 2027-2028",
+        "Primer proyecto refinería greenfield USA en 50 años"
       ],
-      "url": "https://www.nextmsc.com/news/cheniere-sabine-pass-fid-supports-oil-gas-epc-market"
+      "url": "https://portfolio-pplus.com/SiteMains/Details/1469"
     },
     {
-      "target": "Ampo Poyam Valves — Departamento de Compras (Rio Grande LNG Trains 4-5)",
+      "target": "Worley — Supply Chain & Procurement, CP2 LNG Expansion",
       "type": "urgente",
-      "description": "Contactar a Ampo Poyam como cliente potencial Tier-2 para suministro de bolas forjadas inox para los ~15,000 válvulas del proyecto Rio Grande LNG. Train 4 en entrega activa y Train 5 desde early 2027. Presentar propuesta técnica y comercial enfocada en bolas ~4\" 316L para válvulas de bola trunnion-mounted, con capacidad de entrega desde Michigan en 8-12 semanas. Usar esta referencia para futuras homologaciones directas con Bechtel.",
+      "description": "Iniciar proceso formal de registro de proveedor con Worley para el proyecto CP2 LNG adjudicado en noviembre 2026. La ventana de entrada en AVL es de 60-90 días post-adjudicación. AFG debe presentar credenciales de fabricación de bolas de acero inox para válvulas LNG criogénicas y de alta presión, con certificaciones API 6D y NACE. Aprovechar la ubicación Michigan para ofrecer auditorías de planta en tiempo reducido.",
       "signals": [
-        "15,000 válvulas contratadas",
-        "Train 4 entregas jul 2026",
-        "Train 5 early 2027",
-        "Trains 6-8 en pipeline"
+        "Worley adjudicado EPC CP2 LNG noviembre 2026",
+        "Proyecto en fase inicial de procurement",
+        "Sector LNG en pico de demanda de válvulas 2026-2027"
       ],
-      "url": "https://tradearabia.com/News/464941/Ampo-to-supply-15-000-valves-for-Rio-Grande-LNG-development"
+      "url": "https://valve-world-americas.com/tag/lng/feed"
     },
     {
-      "target": "Sempra Infrastructure — Supply Chain / Vendor Development (Port Arthur LNG North)",
-      "type": "comunicacion",
-      "description": "Iniciar contacto de pre-qualification con Sempra Infrastructure para el proyecto Port Arthur LNG North antes de que se establezca la AVL formal (FID esperado jul 2027). Presentar capacidades técnicas y certificaciones. Esta ventana pre-award es la más valiosa del ciclo de proyecto para garantizar inclusión en la lista restringida de licitación. Mencionar explícitamente manufactura doméstica USA (Michigan) como ventaja bajo potenciales Buy American provisions.",
-      "signals": [
-        "Pre-filing FERC agosto 2026",
-        "Aplicación formal jul 2027",
-        "Sin AVL pública aún",
-        "Requiere cualificaciones LNG criogénico y ESD"
-      ],
-      "url": "https://globalflowcontrol.com/newsroom/sempra-advances-port-arthur-lng-north-expansion"
-    },
-    {
-      "target": "Distribuidores de válvulas industriales USA — Flowserve, Emerson, Allied Valve, JS Valve",
-      "type": "distribucion",
-      "description": "Establecer acuerdos de distribución con valve distributors y MRO specialists activos en midstream USA para capturar demanda recurrente del pipeline de 6,065 proyectos activos ($184.2B en valor, 2,512 en últimos 90 días). Propuesta de valor: bolas inox 316L fabricadas en USA sin aranceles, con lead times de 6-10 semanas desde Michigan. Priorizar distribuidores con presencia en Texas, Louisiana y Michigan con acceso a operadores midstream.",
-      "signals": [
-        "6,065 filings activos de proyectos de válvulas USA",
-        "$184.2B valor en 90 días",
-        "10 estados con actividad",
-        "Presión MRO por fallos documentados CSB"
-      ],
-      "url": "https://industrialopatlas.com/industrial-projects/equipment/valves"
-    },
-    {
-      "target": "ExxonMobil Procurement — Beaumont Refinery Expansion $1.9B",
-      "type": "comunicacion",
-      "description": "Identificar el EPC contratado para la expansión de la refinería Beaumont de ExxonMobil ($1.9B, diciembre 2026) y hacer contacto de precalificación de proveedores. Focalizar en bolas inox para válvulas de proceso en unidades nuevas bajo API 600/607. La proximidad geográfica Michigan-Texas y la manufactura doméstica son argumentos de diferenciación clave vs. importaciones chinas gravadas.",
-      "signals": [
-        "Proyecto detectado en filings dic 28 2026",
-        "Escala large-scale",
-        "EPC no anunciado — ventana abierta",
-        "USD 1.9B capex"
-      ],
-      "url": "https://worldtradepro.com/projects/united-states/refining-petrochemicals"
-    },
-    {
-      "target": "Cameron (SLB) — Valve Components Procurement",
+      "target": "PJ Valves — Procurement / Technical Sourcing",
       "type": "partnership",
-      "description": "Explorar acuerdo de suministro de bolas forjadas inox con Cameron (SLB), especificado directamente en estándares de ingeniería de proyectos de transmisión de pipelines y offshore. Cameron usa bolas en diseño Orbit Rising Stem de alto valor para servicio severo. Como fabricante de bolas de alta especificación en Michigan, AFG puede posicionarse como proveedor de componentes para la línea de producción de Cameron, reduciendo su dependencia de importaciones chinas.",
+      "description": "Acercarse a PJ Valves (HQ UK, activo en proyectos LNG USA) como cliente directo de bolas de acero inox forjadas de AFG Michigan. PJ Valves subcontrata componentes de precisión para sus conjuntos de válvulas. AFG Michigan puede ofrecer suministro doméstico USA sin restricciones arancelarias ni logísticas, con trazabilidad certificada. Proponer un acuerdo de suministro preferente para proyectos LNG en USA en los que PJ Valves sea adjudicatario.",
       "signals": [
-        "Cameron especificado directamente en estándares de ingeniería de majors",
-        "Aplicaciones críticas: molecular sieve, H2 service, safety isolation",
-        "SLB tiene footprint USA significativo"
+        "PJ Valves contratos LNG activos en New Jersey",
+        "Empresa especialista que subcontrata componentes",
+        "Presencia creciente en mercado LNG USA"
       ],
-      "url": "https://www.hearkenvalve.com/top-electric-actuated-ball-valve-brands-for-oil-gas"
+      "url": "https://www.gasworld.com/story/pj-valves-wins-650000-contract-for-lng-project/2085939.article"
+    },
+    {
+      "target": "Distribuidores de válvulas industriales en Michigan / Midwest — mercado MRO midstream",
+      "type": "distribucion",
+      "description": "Identificar y contactar distribuidores de válvulas industriales especializados en MRO para operadores midstream en el Midwest (Illinois, Ohio, Indiana, Michigan) para posicionar las bolas de acero inox de AFG como componente de reemplazo premium para mantenimiento de válvulas de bola. El contexto de presión regulatoria PSM y fallos documentados por CSB crea demanda activa de upgrades de componentes críticos. Los distribuidores MRO son el canal más rápido para volumen recurrente.",
+      "signals": [
+        "14% de incidentes PSM relacionados con válvulas de bola (CSB)",
+        "Presión regulatoria activa sobre MRO en midstream",
+        "Sector midstream con infraestructura envejecida en Midwest",
+        "IBISWorld: menor competencia local en Michigan"
+      ],
+      "url": "https://flowmachinery.com/valves/ball-valve-failure-analysis-root-causes-and-prevention-the-7"
+    },
+    {
+      "target": "FortisBC — Supply Chain / Engineering, Tilbury LNG Expansion",
+      "type": "comunicacion",
+      "description": "Contactar al equipo de ingeniería y procurement de FortisBC para el proyecto de expansión Tilbury LNG. Aprovechar el marco USMCA (sin aranceles adicionales para productos fabricados en USA hacia Canada) como argumento comercial clave. Presentar bolas de acero inox 316L de AFG Michigan como componente calificado para válvulas criogénicas y ESD en servicio LNG. Solicitar inicio de proceso de vendor qualification.",
+      "signals": [
+        "Expansión Tilbury LNG en avance activo desde julio 2026",
+        "USMCA elimina barrera arancelaria Michigan-Canada",
+        "Demanda de componentes criogénicos certificados API/NACE"
+      ],
+      "url": "https://valve-world-americas.com/tag/lng/feed"
     }
   ],
   "potential_clients": [
     {
-      "name": "Bechtel Energy Inc.",
+      "name": "Fluor Corporation",
       "type": "EPC",
-      "url": "https://www.bechtel.com",
-      "city": "Houston, TX",
-      "lat": 29.7604,
-      "lng": -95.3698,
-      "reason": "EPC activo en Cheniere Sabine Pass Train 7 ($4.69B, NTP nov 2026) y Rio Grande LNG Trains 1-5. Procurement de válvulas ESD, criogénicas y de aislamiento en curso. Ciclo de homologación de proveedores abierto con ventana crítica en Q1 2027.",
-      "priority": "Alta"
-    },
-    {
-      "name": "Ampo Poyam Valves",
-      "type": "OEM",
-      "url": "https://www.ampo.es",
-      "city": "Legazpi, Gipuzkoa (España) / presencia en Texas USA",
-      "lat": 43.0533,
-      "lng": -2.3382,
-      "reason": "Contrato activo de ~15,000 válvulas para Rio Grande LNG. Requiere bolas forjadas inox en volumen para Trains 4-5 en entrega activa y Trains 6-8 en pipeline. Cliente Tier-2 de acceso inmediato para AFG como proveedor de componentes.",
-      "priority": "Alta"
-    },
-    {
-      "name": "Cheniere Energy",
-      "type": "Operator",
-      "url": "https://www.cheniere.com",
-      "city": "Houston, TX",
-      "lat": 29.7604,
-      "lng": -95.3698,
-      "reason": "Operador de Sabine Pass LNG con FID confirmado para Train 7. Capacidad de especificar directamente proveedores aprobados en sus estándares de ingeniería para válvulas críticas en servicio LNG.",
-      "priority": "Alta"
-    },
-    {
-      "name": "Sempra Infrastructure",
-      "type": "Operator",
-      "url": "https://www.semprainfrastructure.com",
-      "city": "Houston, TX",
-      "lat": 29.7604,
-      "lng": -95.3698,
-      "reason": "Desarrollador de Port Arthur LNG North Expansion con pre-filing FERC activo (ago 2026) y FID esperado en 2027. Ventana de pre-qualification abierta sin AVL establecida. Manufactura USA de AFG es argumento diferencial clave.",
-      "priority": "Alta"
-    },
-    {
-      "name": "Flowserve Corporation",
-      "type": "OEM",
-      "url": "https://www.flowserve.com",
-      "city": "Irving, TX",
+      "url": "https://www.fluor.com",
+      "city": "Irving, Texas",
       "lat": 32.814,
       "lng": -96.9489,
-      "reason": "Fabricante líder de válvulas de bola, globo y plug para sector energético en USA. Presencia activa en proyectos de severe service en oil & gas y LNG. Potencial cliente Tier-2 para bolas forjadas inox producidas en Michigan con lead times competitivos frente a suministro chino gravado al 42.5%.",
+      "reason": "EPC adjudicado para el FEED del Brownsville Refinery (America First Refining), primera refinería greenfield en USA en 50 años. Define AVL de componentes incluyendo bolas de acero inox para válvulas de bola en este y otros proyectos de su cartera.",
       "priority": "Alta"
     },
     {
-      "name": "ExxonMobil Corporation",
-      "type": "Operator",
-      "url": "https://corporate.exxonmobil.com",
-      "city": "Spring, TX",
-      "lat": 30.0799,
-      "lng": -95.4172,
-      "reason": "Operador de la expansión de refinería Beaumont ($1.9B, detectado dic 2026). Requiere válvulas de proceso con bolas inox bajo API 600/607 para nuevas unidades. Manufactura doméstica en Michigan refuerza cumplimiento con estándares de trazabilidad material de ExxonMobil.",
-      "priority": "Media"
-    },
-    {
-      "name": "SLB (Cameron Valves)",
-      "type": "OEM",
-      "url": "https://www.slb.com",
-      "city": "Houston, TX",
+      "name": "Worley",
+      "type": "EPC",
+      "url": "https://www.worley.com",
+      "city": "Houston, Texas",
       "lat": 29.7604,
       "lng": -95.3698,
-      "reason": "Cameron/SLB especificado directamente en estándares de ingeniería de majors para pipelines y offshore. Fab de válvulas Orbit Rising Stem y trunnion-mounted requiere bolas de alta especificación. Potencial acuerdo de suministro de componentes forjados inox desde Michigan.",
+      "reason": "Adjudicado EPC del proyecto CP2 LNG Expansion en noviembre 2026. Gestiona procurement de componentes de válvulas para proyectos LNG de alta presión y servicio criogénico. Ventana de entrada en AVL abierta en Q1 2027.",
+      "priority": "Alta"
+    },
+    {
+      "name": "PJ Valves",
+      "type": "OEM",
+      "url": "https://www.pjvalves.com",
+      "city": "Houston, Texas (operaciones USA)",
+      "lat": 29.7604,
+      "lng": -95.3698,
+      "reason": "Fabricante y proveedor especialista de válvulas con contrato LNG activo en New Jersey ($650K). Subcontrata componentes de precisión como bolas forjadas. Cliente directo natural para AFG Michigan con suministro doméstico USA.",
+      "priority": "Alta"
+    },
+    {
+      "name": "FortisBC",
+      "type": "Operator",
+      "url": "https://www.fortisbc.com",
+      "city": "Surrey, British Columbia, Canada",
+      "lat": 49.1913,
+      "lng": -122.849,
+      "reason": "Operador de la expansión Tilbury LNG activa desde julio 2026. Requiere componentes para válvulas criogénicas y ESD. Acceso desde Michigan sin barreras arancelarias bajo USMCA. Proyecto en ejecución activa.",
       "priority": "Media"
     },
     {
       "name": "Allied Valve Inc.",
-      "type": "Distributor",
+      "type": "MRO",
       "url": "https://alliedvalveinc.com",
-      "city": "Tulsa, OK",
-      "lat": 36.154,
-      "lng": -95.9928,
-      "reason": "Distribuidor y proveedor de servicios MRO de válvulas midstream en USA con modelo de servicio proactivo. Acceso directo a operadores de pipelines midstream en múltiples estados. Canal de distribución ideal para bolas de repuesto MRO fabricadas en Michigan.",
+      "city": "USA (Midwest / múltiples locaciones)",
+      "lat": 41.8781,
+      "lng": -87.6298,
+      "reason": "Proveedor especializado en servicios de válvulas MRO para operadores midstream en USA. Activo en mantenimiento de válvulas de bola, gate, plug y trunnion para pipelines. Canal de distribución ideal para bolas de reemplazo de AFG Michigan en mercado MRO.",
       "priority": "Media"
+    },
+    {
+      "name": "JS Valve",
+      "type": "MRO",
+      "url": "https://jsvalve.com",
+      "city": "USA (Midstream pipeline services)",
+      "lat": 36.1627,
+      "lng": -86.7816,
+      "reason": "Especialista en reparación y servicio de campo de válvulas para midstream y pipeline en USA. Reparación de trunnion ball valves, diverter y plug. Consume bolas de reemplazo de precisión. Proveedor MRO activo con demanda recurrente de componentes.",
+      "priority": "Media"
+    },
+    {
+      "name": "America First Refining",
+      "type": "Operator",
+      "url": "https://www.americafirstrefining.com",
+      "city": "Brownsville, Texas",
+      "lat": 25.9017,
+      "lng": -97.4975,
+      "reason": "Owner del primer proyecto de refinería greenfield en USA en 50 años. Aunque el procurement de componentes pasará por Fluor (EPC), el owner influye en la definición de specs y políticas de contenido americano. Contacto relevante para posicionamiento de marca y domestic sourcing.",
+      "priority": "Baja"
     }
   ],
   "sources": [
+    {
+      "title": "Ball Valve Leakage: Causes, Prevention and Maintenance Best Practices for Oil and Gas | ONERO",
+      "url": "https://www.hkonero.com/blog/ball-valve-leakage-causes-prevention-maintenance-oil-gas-2026"
+    },
     {
       "title": "Prevent Ball Valve Failures in Oil & Gas Midstream — FlowMachinery",
       "url": "https://flowmachinery.com/valves/why-62-of-ball-valve-failures-in-oil-gas-occur-in-midstream"
@@ -372,10 +355,6 @@
       "url": "https://flowmachinery.com/valves/7-ball-valve-failure-case-studies-that-cost-facilities-280k"
     },
     {
-      "title": "SLVCN Oil & Gas Ball Valve Solutions at CAOG 2026 - SLVCN",
-      "url": "https://www.slvcnvalve.com/news/slvcn-to-showcase-oil-gas-ball-valve-solutions-at-caog-2026"
-    },
-    {
       "title": "Sempra Advances Port Arthur LNG North Expansion - Global Flow Control",
       "url": "https://globalflowcontrol.com/newsroom/sempra-advances-port-arthur-lng-north-expansion"
     },
@@ -388,12 +367,12 @@
       "url": "https://tradearabia.com/News/464941/Ampo-to-supply-15-000-valves-for-Rio-Grande-LNG-development"
     },
     {
-      "title": "Valve Project Leads: Upcoming Projects by State (Dec 2026)",
-      "url": "https://industrialopatlas.com/industrial-projects/equipment/valves"
-    },
-    {
       "title": "LNG Archives - Valve World Americas",
       "url": "https://valve-world-americas.com/tag/lng/feed"
+    },
+    {
+      "title": "Top LNG Companies 2026: Capacity Wave, Project Pipeline and Sourcing Map — Industry News | SpecForge",
+      "url": "https://www.sourcebyspec.com/news/top-lng-companies-2026-capacity-wave-project-pipeline-and-sourcing-map.html"
     },
     {
       "title": "HTS 8481.30.20.90: Check (nonreturn) valves, of steel – Duty Rates & Tariffs",
@@ -409,11 +388,11 @@
     },
     {
       "title": "How Tariffs and Trade Policies Affect China-US Ball Valve Shipments (2026 Update)",
-      "url": "https://www.chenyuvalves.com/news/how-tariffs-and-trade-policies-affect-china-us-ball-valve-shipments-2026-update.html"
+      "url": "https://www.latestnewsblogger.com/how-tariffs-and-trade-policies-affect-china-us-ball-valve-shipments-2026-update.html"
     },
     {
-      "title": "How Tariffs and Trade Policies Affect China-US Ball Valve Shipments (2026 Update)",
-      "url": "https://www.latestnewsblogger.com/how-tariffs-and-trade-policies-affect-china-us-ball-valve-shipments-2026-update.html"
+      "title": "Import Steel from China to USA: What Duties, Tariffs, and Docu...",
+      "url": "https://www.baoliironsteel.com/import-steel-from-china-to-usa-what-duties-tariffs-and-documentation-required-in-2026"
     }
   ],
   "chat_users": [
